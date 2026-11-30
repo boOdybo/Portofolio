@@ -45,6 +45,9 @@ const I18N_DICTIONARY = {
       fabEyebrow: "Digital Fabrication & Lab Readiness",
       fabTitle: "From Digital Design to Physical Prototypes",
       fabDesc: "A transparent view of current exposure, working knowledge, and the practical machine-operation skills being developed.",
+      trainingEyebrow: "Technical Education & Knowledge Transfer",
+      trainingTitle: "Teaching Technology Through Practical Projects",
+      trainingDesc: "A training approach that connects core concepts, guided experimentation, troubleshooting, and complete project outcomes.",
       malazEyebrow: "Educational Dissemination",
       malazTitle: "Malaz Academy — 262 Educational Lectures",
       malazDesc: "Author and instructor of a comprehensive digital university library covering Calculus, Control Theory, Intel 8085 Assembly, and Electronics.",
@@ -78,6 +81,24 @@ const I18N_DICTIONARY = {
       identificationTitle: "Identification & Data Storage",
       identificationNote: "Contactless identification and removable-storage workflows. FAT32 is a file system, not a communication protocol.",
       integrityNote: "Each item should be traceable to a project, implementation evidence, and the actual role performed."
+    },
+    training: {
+      embeddedTitle: "Embedded Electronics",
+      embeddedDesc: "Arduino, ESP32, microcontrollers, sensor interfacing, basic electronics, and firmware fundamentals.",
+      roboticsTitle: "Robotics & Project-Based Learning",
+      roboticsDesc: "Mechanical/electronic integration, motor drivers, sensing, control logic, debugging, and staged project delivery.",
+      mentoringTitle: "Technical Mentoring",
+      mentoringDesc: "Helping learners structure requirements, choose components, integrate subsystems, test prototypes, and explain design decisions.",
+      experienceNote: "Teaching and technical education experience: approximately six years, alongside the Malaz Academy content archive and TronicsHub activities."
+    },
+    training: {
+      embeddedTitle: "الإلكترونيات والأنظمة المدمجة",
+      embeddedDesc: "الأردوينو وESP32 والمتحكمات الدقيقة وواجهات الحساسات وأساسيات الإلكترونيات والبرمجيات المدمجة.",
+      roboticsTitle: "الروبوتات والتعلم القائم على المشروعات",
+      roboticsDesc: "تكامل الميكانيكا والإلكترونيات ومشغلات المحركات والاستشعار ومنطق التحكم وتصحيح الأخطاء وتنفيذ المشروع على مراحل.",
+      mentoringTitle: "الإرشاد التقني",
+      mentoringDesc: "مساعدة المتعلمين على تحديد المتطلبات واختيار المكونات ودمج الأنظمة الفرعية واختبار النماذج وشرح قرارات التصميم.",
+      experienceNote: "خبرة في التدريس والتعليم التقني تقارب ست سنوات، إلى جانب المحتوى التعليمي في Malaz Academy وأنشطة TronicsHub."
     },
     fab: {
       statusExposure: "Limited practical exposure",
@@ -148,6 +169,9 @@ const I18N_DICTIONARY = {
       fabEyebrow: "التصنيع الرقمي والاستعداد المعملي",
       fabTitle: "من التصميم الرقمي إلى النموذج المادي",
       fabDesc: "عرض واضح لمستوى الخبرة الحالية والمعرفة العملية والمهارات التي يجري تطويرها لتشغيل معدات التصنيع.",
+      trainingEyebrow: "التعليم التقني ونقل المعرفة",
+      trainingTitle: "تعليم التكنولوجيا من خلال المشروعات العملية",
+      trainingDesc: "منهج تدريبي يربط المفاهيم الأساسية بالتجربة الموجهة واستكشاف الأعطال وتنفيذ المشروعات المتكاملة.",
       malazEyebrow: "المحتوى التعليمي",
       malazTitle: "أكاديمية ملاذ — 262 محاضرة جامعية مصورة",
       malazDesc: "مكتبة علمية شاملة تضم شروحات تفصيلية في التفاضل والتكامل، نظريات التحكم، لغة تجميع 8085، والدوائر الكهربائية.",

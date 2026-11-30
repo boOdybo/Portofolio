@@ -303,8 +303,8 @@ const PORTFOLIO_DATA = {
         ar: "جمع بيانات جودة المياه والأملاح والتدفق وتوثيقها لحظياً"
       },
       summary: {
-        en: "A process-monitoring prototype for water-desalination testing. The documented architecture acquires readings from TDS, temperature, pressure, and water-flow sensors and stores records on removable SD media.",
-        ar: "نموذج أولي لمراقبة عملية تحلية المياه؛ تجمع معمارية النظام قراءات الأملاح الكلية الذائبة والحرارة والضغط ومعدل التدفق، مع حفظ السجلات على بطاقة SD."
+        en: "A water-desalination monitoring system record describing acquisition of TDS, temperature, pressure, and flow readings with removable SD logging. Implementation status and calibration evidence should be documented.",
+        ar: "سجل مشروع لمراقبة منظومة تحلية المياه وجمع قراءات الأملاح والحرارة والضغط والتدفق مع التسجيل على بطاقة SD؛ يلزم توثيق حالة التنفيذ وأدلة المعايرة."
       },
       architecture: "Analog TDS Probe + Hall-Effect Flow Sensor + Temp Probe ➔ ADC Filter Matrix ➔ Embedded Logger + CSV Engine",
       specs: [

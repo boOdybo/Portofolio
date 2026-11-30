@@ -16,6 +16,7 @@ class HardwareOscilloscope {
 
     this.initResize();
     this.bindControls();
+    this.updateTelemetry();
     this.render = this.render.bind(this);
     requestAnimationFrame(this.render);
   }

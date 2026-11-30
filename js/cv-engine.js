@@ -143,13 +143,9 @@ class CvEngine {
         <!-- Technical Skills Matrix -->
         <div class="cv-sheet-section">
           <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'المهارات التقنية الأساسية' : 'CORE TECHNICAL SKILLS'}</h3>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            ${roleInfo.coreSkills.map(sk => `
-              <span style="font-family: var(--font-mono); font-size: 0.78rem; padding: 4px 10px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; color: #166534; font-weight: 600;">
-                ${sk}
-              </span>
-            `).join('')}
-          </div>
+          <ul class="cv-sheet-bullets">
+            ${roleInfo.coreSkills.map(sk => `<li>${sk}</li>`).join('')}
+          </ul>
         </div>
 
         <!-- Experience -->

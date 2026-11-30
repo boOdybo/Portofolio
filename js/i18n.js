@@ -10,6 +10,7 @@ const I18N_DICTIONARY = {
       highlights: "Distinction",
       projects: "Projects",
       skills: "Skills",
+      fabLab: "Fab Lab",
       malaz: "Malaz Academy",
       tronicshub: "TronicsHub",
       cv: "Interactive CV",
@@ -37,19 +38,25 @@ const I18N_DICTIONARY = {
       projectsDesc: "From custom medical instrumentation and AI robotics to assistive wearables and industrial telemetry.",
       skillsEyebrow: "Technical Expertise",
       skillsTitle: "Hardware, Firmware & Analytical Capabilities",
-      skillsDesc: "A multi-disciplinary stack combining low-level register mastery, PCB layout, control systems theory, and higher mathematics.",
+      skillsDesc: "Embedded firmware, electronics, communication interfaces, prototyping, and technical problem-solving, organized by practical domain.",
+      protocolEyebrow: "Communication & Interfaces",
+      protocolTitle: "Protocols Used Across the Project Portfolio",
+      protocolDesc: "A project-linked view of the buses, interfaces, and network technologies represented in documented work.",
+      fabEyebrow: "Digital Fabrication & Lab Readiness",
+      fabTitle: "From Digital Design to Physical Prototypes",
+      fabDesc: "A transparent view of current exposure, working knowledge, and the practical machine-operation skills being developed.",
       malazEyebrow: "Educational Dissemination",
       malazTitle: "Malaz Academy — 262 Educational Lectures",
       malazDesc: "Author and instructor of a comprehensive digital university library covering Calculus, Control Theory, Intel 8085 Assembly, and Electronics.",
       tronicshubEyebrow: "Hardware Lab & Innovation",
       tronicshubTitle: "TronicsHub Prototyping & Services",
-      tronicshubDesc: "Independent hardware engineering initiative delivering custom embedded devices, PCB solutions, and graduation project mentoring.",
+      tronicshubDesc: "An applied electronics and prototyping initiative covering embedded devices, PCB design, robotics training, technical troubleshooting, and project mentoring.",
       cvEyebrow: "Career & Experience",
       cvTitle: "Interactive ATS Master CV Workstation",
       cvDesc: "Select your target role to filter qualifications, project evidence, and export a clean ATS-friendly resume.",
       contactEyebrow: "Get In Touch",
       contactTitle: "Initiate Direct Technical Contact",
-      contactDesc: "Ready to discuss embedded systems development, hardware prototyping, project collaboration, or engineering roles."
+      contactDesc: "Open to technical roles involving embedded systems, electronics prototyping, technical training, and supervised digital-fabrication workflows."
     },
     modal: {
       architectureFlow: "System Architecture & Data Flow",
@@ -60,7 +67,31 @@ const I18N_DICTIONARY = {
     cv: {
       exportPdf: "Print / Save ATS PDF",
       copyText: "Copy Plaintext CV",
-      targetRole: "Target Role View:"
+      targetRole: "Target Role View:",
+      fabLabRole: "Fab Lab Manager / Technical Supervisor"
+    },
+    protocols: {
+      peripheralTitle: "Peripheral & Hardware Interfaces",
+      peripheralNote: "Sensor, display, storage, audio, and actuator interfacing. Protocols are listed only where supported by project records.",
+      networkTitle: "Wireless & Network Integration",
+      networkNote: "Device connectivity, local-network data exchange, and application/server integration.",
+      identificationTitle: "Identification & Data Storage",
+      identificationNote: "Contactless identification and removable-storage workflows. FAT32 is a file system, not a communication protocol.",
+      integrityNote: "Each item should be traceable to a project, implementation evidence, and the actual role performed."
+    },
+    fab: {
+      statusExposure: "Limited practical exposure",
+      statusLearning: "Practical machine training required",
+      fdmTitle: "FDM 3D Printing",
+      fdmDesc: "Basic familiarity with the additive workflow, printed-part constraints, and prototype enclosure use. Further machine practice and documented sample parts are needed.",
+      laserTitle: "CO₂ Laser Cutting & Engraving",
+      laserDesc: "Learning path: vector preparation, material suitability, kerf and focus concepts, power/speed settings, extraction, fire prevention, and machine-specific operating procedures.",
+      millingTitle: "CNC Milling",
+      millingDesc: "Learning path: workholding, tool selection, coordinate setup, feeds and speeds, toolpaths, simulation, chip/dust control, and supervised machine operation.",
+      workflowEyebrow: "Prototype Workflow",
+      workflowTitle: "A Repeatable Build-and-Validate Process",
+      step1: "Requirements", step2: "CAD / Circuit Design", step3: "CAM / Fabrication Plan", step4: "Build & Assembly", step5: "Test & Iterate",
+      workflowNote: "Machine access, material selection, risk assessment, extraction, PPE, supervision, and machine-specific SOPs must be addressed before any fabrication job is released."
     },
     contact: {
       phoneTitle: "Phone & WhatsApp",
@@ -82,6 +113,7 @@ const I18N_DICTIONARY = {
       highlights: "التميز والجوائز",
       projects: "المشاريع",
       skills: "المهارات",
+      fabLab: "التصنيع الرقمي",
       malaz: "قناة ملاذ",
       tronicshub: "ترونكس هب",
       cv: "السيرة الذاتية (CV)",
@@ -109,19 +141,25 @@ const I18N_DICTIONARY = {
       projectsDesc: "من الأجهزة الطبية الذكية وروبوتات الذكاء الاصطناعي إلى القفازات المساعدة ومحطات المراقبة الصناعية.",
       skillsEyebrow: "المصفوفة التقنية",
       skillsTitle: "العتاد، الفيرموير، والقدرات التحليلية",
-      skillsDesc: "مزيج تخصصي يجمع بين التحكم منخفض المستوى في المسجلات، تصميم الـ PCB، نظريات التحكم، والرياضيات المتقدمة.",
+      skillsDesc: "البرمجيات المدمجة والإلكترونيات وواجهات الاتصال والنماذج الأولية وحل المشكلات التقنية، مصنفة حسب المجال التطبيقي.",
+      protocolEyebrow: "الاتصالات والواجهات",
+      protocolTitle: "البروتوكولات والواجهات المستخدمة في المشروعات",
+      protocolDesc: "عرض يربط نواقل الاتصال والواجهات وتقنيات الشبكات بالمشروعات التي وردت في سجل الأعمال.",
+      fabEyebrow: "التصنيع الرقمي والاستعداد المعملي",
+      fabTitle: "من التصميم الرقمي إلى النموذج المادي",
+      fabDesc: "عرض واضح لمستوى الخبرة الحالية والمعرفة العملية والمهارات التي يجري تطويرها لتشغيل معدات التصنيع.",
       malazEyebrow: "المحتوى التعليمي",
       malazTitle: "أكاديمية ملاذ — 262 محاضرة جامعية مصورة",
       malazDesc: "مكتبة علمية شاملة تضم شروحات تفصيلية في التفاضل والتكامل، نظريات التحكم، لغة تجميع 8085، والدوائر الكهربائية.",
       tronicshubEyebrow: "معمل الابتكار والعتاد",
       tronicshubTitle: "خدمات وحلول TronicsHub التقنية",
-      tronicshubDesc: "مبادرة لتطوير النماذج الأولية للأجهزة الإلكترونية، وتصميم الدوائر المطبوعة، واحتضان مشاريع التخرج.",
+      tronicshubDesc: "مبادرة تطبيقية للإلكترونيات والنماذج الأولية تشمل الأجهزة المدمجة وتصميم الدوائر المطبوعة وتدريب الروبوتات والدعم الفني وإرشاد المشروعات.",
       cvEyebrow: "المسار المهني",
       cvTitle: "محطة السيرة الذاتية التفاعلية (ATS Master CV)",
       cvDesc: "اختر المسار المستهدف لتصفية المؤهلات والمشاريع وطباعة نسخة مطابقة لمعايير أنظمة التوظيف ATS.",
       contactEyebrow: "قنوات التواصل",
       contactTitle: "تواصل مهني مباشر وسريع",
-      contactDesc: "جاهز لمناقشة تطوير الأنظمة المدمجة، تصنيع النماذج الأولية، أو الانضمام لفرق العمل الهندسية."
+      contactDesc: "متاح لمناقشة فرص تطوير الأنظمة المدمجة والنماذج الإلكترونية الأولية والتدريب التقني وسير عمل التصنيع الرقمي تحت الإشراف."
     },
     modal: {
       architectureFlow: "معمارية النظام وسلسلة تدفق البيانات",
@@ -132,7 +170,31 @@ const I18N_DICTIONARY = {
     cv: {
       exportPdf: "طباعة / حفظ كـ PDF (ATS)",
       copyText: "نسخ النص كاملاً",
-      targetRole: "المسار الوظيفي المستهدف:"
+      targetRole: "المسار الوظيفي المستهدف:",
+      fabLabRole: "مدير معمل تصنيع رقمي / مشرف تقني"
+    },
+    protocols: {
+      peripheralTitle: "واجهات المكونات والعتاد",
+      peripheralNote: "ربط الحساسات والشاشات ووحدات التخزين والصوت والمشغلات. تُذكر الواجهات وفق ما تدعمه سجلات المشروعات.",
+      networkTitle: "الاتصال اللاسلكي والشبكي",
+      networkNote: "اتصال الأجهزة وتبادل البيانات داخل الشبكات المحلية والتكامل مع التطبيقات والخوادم.",
+      identificationTitle: "التعريف وتخزين البيانات",
+      identificationNote: "التعريف اللا تلامسي وسير العمل مع وحدات التخزين القابلة للإزالة. FAT32 نظام ملفات وليس بروتوكول اتصال.",
+      integrityNote: "لا يعني إدراج هذه التقنيات تساوي مستوى الإتقان فيها. ينبغي ربط كل تقنية بمشروع ودليل تنفيذ ودور محدد."
+    },
+    fab: {
+      statusExposure: "خبرة عملية محدودة",
+      statusLearning: "يتطلب تدريبًا عمليًا على الماكينة",
+      fdmTitle: "الطباعة ثلاثية الأبعاد بتقنية FDM",
+      fdmDesc: "معرفة أساسية بسير عمل التصنيع بالإضافة وقيود الأجزاء المطبوعة واستخدامها في أغلفة النماذج الأولية. يلزم مزيد من الممارسة وتوثيق عينات عملية.",
+      laserTitle: "القطع والحفر بليزر CO₂",
+      laserDesc: "مسار التعلم: تجهيز ملفات Vector، ملاءمة الخامات، مفاهيم Kerf وFocus، إعدادات القدرة والسرعة، شفط الأبخرة، الوقاية من الحريق، وإجراءات التشغيل الخاصة بالماكينة.",
+      millingTitle: "التفريز باستخدام CNC",
+      millingDesc: "مسار التعلم: تثبيت الخامة، اختيار الأداة، ضبط الإحداثيات، سرعات القطع والتغذية، مسارات التشغيل، المحاكاة، التحكم في الرايش والغبار، والتشغيل تحت الإشراف.",
+      workflowEyebrow: "سير عمل النموذج الأولي",
+      workflowTitle: "عملية قابلة للتكرار من التصميم إلى التحقق",
+      step1: "تحديد المتطلبات", step2: "تصميم CAD والدوائر", step3: "خطة CAM والتصنيع", step4: "التصنيع والتجميع", step5: "الاختبار والتحسين",
+      workflowNote: "يجب تقييم الماكينة والخامة والمخاطر والشفط ووسائل الوقاية والإشراف وإجراءات التشغيل الخاصة قبل بدء أي عملية تصنيع."
     },
     contact: {
       phoneTitle: "الهاتف والواتساب",

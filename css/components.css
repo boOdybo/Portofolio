@@ -1312,3 +1312,12 @@
 .project-contribution-block p{margin:0;color:var(--text-secondary);line-height:1.75;font-size:.9rem}
 @media(max-width:900px){.protocol-groups-grid,.fab-capabilities-grid{grid-template-columns:1fr 1fr}.fab-workflow-panel{grid-template-columns:1fr}}
 @media(max-width:600px){.protocol-groups-grid,.fab-capabilities-grid{grid-template-columns:1fr}.fab-workflow-steps{align-items:stretch}.fab-workflow-steps b{display:none}.fab-workflow-steps span{flex:1 1 42%}}
+
+
+.training-capabilities-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.training-capability-card{position:relative;min-width:0;padding:22px;border:1px solid var(--border-subtle);border-radius:16px;background:var(--bg-card)}
+.training-index{display:inline-block;margin-bottom:14px;color:var(--color-primary);font:700 .78rem var(--font-mono);letter-spacing:.08em}
+.training-capability-card h3{margin:0 0 9px;color:var(--text-main);font-size:1.05rem}
+.training-capability-card p,.training-experience-note{margin:0;color:var(--text-muted);font-size:.9rem;line-height:1.75}
+.training-experience-note{margin-top:18px;padding:14px 18px;border-inline-start:3px solid var(--color-primary);background:var(--bg-card);border-radius:8px}
+@media(max-width:800px){.training-capabilities-grid{grid-template-columns:1fr}}

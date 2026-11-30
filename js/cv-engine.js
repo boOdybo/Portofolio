@@ -257,6 +257,28 @@ class CvEngine {
 }
 
 // Global initialization
-window.addEventListener('DOMContentLoaded', () => {
-  window.cvEngineInstance = new CvEngine('cvPaperContainer');
-});
+// Support both normal page parsing and scripts loaded after DOMContentLoaded.
+function initializeCvEngine() {
+  const container = document.getElementById('cvPaperContainer');
+  if (!container || window.cvEngineInstance) return;
+
+  try {
+    if (typeof PORTFOLIO_DATA === 'undefined' || !PORTFOLIO_DATA.profile) {
+      throw new Error('Portfolio data is not available when the CV engine initializes.');
+    }
+    window.cvEngineInstance = new CvEngine('cvPaperContainer');
+  } catch (error) {
+    console.error('[CV Engine] Initialization failed:', error);
+    container.innerHTML = `
+      <div class="cv-sheet-preview" role="alert">
+        <h2 class="cv-sheet-name">تعذر تحميل السيرة الذاتية</h2>
+        <p>حدث خطأ أثناء إنشاء محتوى السيرة. أعد تحميل الصفحة، وإذا استمرت المشكلة يرجى إبلاغنا.</p>
+      </div>`;
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializeCvEngine, { once: true });
+} else {
+  initializeCvEngine();
+}

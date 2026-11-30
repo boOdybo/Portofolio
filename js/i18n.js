@@ -32,10 +32,10 @@ const I18N_DICTIONARY = {
     sections: {
       distinctionEyebrow: "Key Distinctions",
       distinctionTitle: "Academic Excellence & National Recognition",
-      distinctionDesc: "A proven track record of engineering precision, top-tier academic ranking, and multiple innovation competition victories.",
+      distinctionDesc: "Academic achievement, project distinction, and participation in innovation competitions.",
       projectsEyebrow: "Engineering Portfolio",
-      projectsTitle: "Selected Hardware & Embedded Systems",
-      projectsDesc: "From custom medical instrumentation and AI robotics to assistive wearables and industrial telemetry.",
+      projectsTitle: "Selected Technical Projects & Prototypes",
+      projectsDesc: "A cross-section of embedded devices, robotics, assistive concepts, monitoring systems, and prototype development.",
       skillsEyebrow: "Technical Expertise",
       skillsTitle: "Hardware, Firmware & Analytical Capabilities",
       skillsDesc: "Embedded firmware, electronics, communication interfaces, prototyping, and technical problem-solving, organized by practical domain.",
@@ -91,15 +91,6 @@ const I18N_DICTIONARY = {
       mentoringDesc: "Helping learners structure requirements, choose components, integrate subsystems, test prototypes, and explain design decisions.",
       experienceNote: "Teaching and technical education experience: approximately six years, alongside the Malaz Academy content archive and TronicsHub activities."
     },
-    training: {
-      embeddedTitle: "الإلكترونيات والأنظمة المدمجة",
-      embeddedDesc: "الأردوينو وESP32 والمتحكمات الدقيقة وواجهات الحساسات وأساسيات الإلكترونيات والبرمجيات المدمجة.",
-      roboticsTitle: "الروبوتات والتعلم القائم على المشروعات",
-      roboticsDesc: "تكامل الميكانيكا والإلكترونيات ومشغلات المحركات والاستشعار ومنطق التحكم وتصحيح الأخطاء وتنفيذ المشروع على مراحل.",
-      mentoringTitle: "الإرشاد التقني",
-      mentoringDesc: "مساعدة المتعلمين على تحديد المتطلبات واختيار المكونات ودمج الأنظمة الفرعية واختبار النماذج وشرح قرارات التصميم.",
-      experienceNote: "خبرة في التدريس والتعليم التقني تقارب ست سنوات، إلى جانب المحتوى التعليمي في Malaz Academy وأنشطة TronicsHub."
-    },
     fab: {
       statusExposure: "Limited practical exposure",
       statusLearning: "Practical machine training required",
@@ -142,9 +133,9 @@ const I18N_DICTIONARY = {
       talkCta: "ابدأ محادثة"
     },
     hero: {
-      status: "متاح لمشاريع وتوظيف الأنظمة المدمجة والإلكترونيات",
+      status: "الأنظمة المدمجة • النماذج الأولية • التدريب التقني",
       greeting: "مرحباً، أنا",
-      bio: "مطور إلكترونيات وأنظمة مدمجة ومؤسس TronicsHub. متخصص في ابتكار معمارية الأنظمة المدمجة الصلبة، قياس الإشارات الحيوية، تصميم الـ PCB، الروبوتات والرياضيات التطبيقية الجامعية.",
+      bio: "مطور أنظمة مدمجة ومدرب تقني ومؤسس TronicsHub، أركز على تحويل الأفكار إلى نماذج عملية عبر الإلكترونيات والبرمجيات المدمجة والروبوتات وتكامل الأنظمة والتدريب التطبيقي.",
       viewProjectsBtn: "استعراض المشاريع",
       viewCvBtn: "السيرة الذاتية التفاعلية",
       contactBtn: "تواصل مباشر",
@@ -156,10 +147,10 @@ const I18N_DICTIONARY = {
     sections: {
       distinctionEyebrow: "التميز والريادة",
       distinctionTitle: "التفوق الأكاديمي والجوائز الوطنية",
-      distinctionDesc: "سجل حافل بالدقة الهندسية، المراكز الأولى أكاديمياً، والانتصارات المتتالية في كبرى مسابقات الابتكار.",
+      distinctionDesc: "التميز الأكاديمي ومشروع التخرج والإنجازات في مسابقات الابتكار.",
       projectsEyebrow: "معرض المشروعات الهندسية",
-      projectsTitle: "أنظمة العتاد والأنظمة المدمجة المنفذة",
-      projectsDesc: "من الأجهزة الطبية الذكية وروبوتات الذكاء الاصطناعي إلى القفازات المساعدة ومحطات المراقبة الصناعية.",
+      projectsTitle: "مشروعات تقنية ونماذج أولية مختارة",
+      projectsDesc: "نماذج ومشروعات في الأنظمة المدمجة والروبوتات والتقنيات المساعدة والقياس والمراقبة وتطوير النماذج الأولية.",
       skillsEyebrow: "المصفوفة التقنية",
       skillsTitle: "العتاد، الفيرموير، والقدرات التحليلية",
       skillsDesc: "البرمجيات المدمجة والإلكترونيات وواجهات الاتصال والنماذج الأولية وحل المشكلات التقنية، مصنفة حسب المجال التطبيقي.",
@@ -205,6 +196,15 @@ const I18N_DICTIONARY = {
       identificationTitle: "التعريف وتخزين البيانات",
       identificationNote: "التعريف اللا تلامسي وسير العمل مع وحدات التخزين القابلة للإزالة. FAT32 نظام ملفات وليس بروتوكول اتصال.",
       integrityNote: "لا يعني إدراج هذه التقنيات تساوي مستوى الإتقان فيها. ينبغي ربط كل تقنية بمشروع ودليل تنفيذ ودور محدد."
+    },
+    training: {
+      embeddedTitle: "الإلكترونيات والأنظمة المدمجة",
+      embeddedDesc: "الأردوينو وESP32 والمتحكمات الدقيقة وواجهات الحساسات وأساسيات الإلكترونيات والبرمجيات المدمجة.",
+      roboticsTitle: "الروبوتات والتعلم القائم على المشروعات",
+      roboticsDesc: "تكامل الميكانيكا والإلكترونيات ومشغلات المحركات والاستشعار ومنطق التحكم وتصحيح الأخطاء وتنفيذ المشروع على مراحل.",
+      mentoringTitle: "الإرشاد التقني",
+      mentoringDesc: "مساعدة المتعلمين على تحديد المتطلبات واختيار المكونات ودمج الأنظمة الفرعية واختبار النماذج وشرح قرارات التصميم.",
+      experienceNote: "خبرة في التدريس والتعليم التقني تقارب ست سنوات، إلى جانب المحتوى التعليمي في Malaz Academy وأنشطة TronicsHub."
     },
     fab: {
       statusExposure: "خبرة عملية محدودة",

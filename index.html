@@ -38,7 +38,7 @@
         <a href="#hero" class="nav-brand">
           <div class="brand-badge">AF</div>
           <div class="brand-text">
-            <span class="brand-name">Abdelrahman Fathi</span>
+            <span class="brand-name" data-i18n="hero.fullName">Abdelrahman Fathi</span>
             <span class="brand-sub">TronicsHub &bull; Malaz</span>
           </div>
         </a>
@@ -131,9 +131,7 @@
                   <span data-i18n="hero.status">Embedded Systems • Prototyping • Technical Training</span>
                 </div>
 
-                <h1 class="hero-name">
-                  Abdelrahman <span class="shimmer-text">Fathi</span>
-                </h1>
+                <h1 class="hero-name" data-i18n="hero.fullName">Abdelrahman Fathi</h1>
 
                 <div class="hero-role-banner" id="heroSubtitleRotate">
                   Embedded Systems, Prototyping &amp; Technical Training
@@ -170,10 +168,6 @@
                   <span class="metric-tag">Academic Distinction</span>
                 </div>
                 <div class="metric-box">
-                  <span class="metric-num mint">300/300</span>
-                  <span class="metric-tag">Grad Project Score</span>
-                </div>
-                <div class="metric-box">
                   <span class="metric-num cyan">262</span>
                   <span class="metric-tag">Malaz Lectures</span>
                 </div>
@@ -187,12 +181,15 @@
                   <span class="pulse-led" style="background: var(--color-primary); box-shadow: 0 0 8px var(--color-primary);"></span>
                   <span data-i18n="hero.oscTitle">Signal Monitor</span>
                 </div>
-                <div class="scope-mode-tabs">
-                  <button class="scope-tab-btn active" data-mode="uart">UART</button>
+                <div class="scope-mode-tabs" aria-label="Signal examples">
+                  <button class="scope-tab-btn active" data-mode="square">SQUARE</button>
+                  <button class="scope-tab-btn" data-mode="sine">SINE</button>
+                  <button class="scope-tab-btn" data-mode="triangle">TRIANGLE</button>
+                  <button class="scope-tab-btn" data-mode="sawtooth">SAWTOOTH</button>
+                  <button class="scope-tab-btn" data-mode="pwm">PWM</button>
+                  <button class="scope-tab-btn" data-mode="uart">UART</button>
                   <button class="scope-tab-btn" data-mode="i2c">I²C</button>
                   <button class="scope-tab-btn" data-mode="spi">SPI</button>
-                  <button class="scope-tab-btn" data-mode="pwm">PWM</button>
-                  <button class="scope-tab-btn" data-mode="sine">ANALOG</button>
                 </div>
               </div>
 
@@ -210,15 +207,30 @@
                   <span class="telemetry-reading" id="hudVolt">3.3V Logic</span>
                 </div>
                 <div class="telemetry-cell">
-                  <span class="telemetry-tag" data-i18n="hero.busProtocol">Bus Protocol</span>
+                  <span class="telemetry-tag" data-i18n="hero.signalMode">Signal / Interface</span>
                   <span class="telemetry-reading" id="hudBus">UART (8N1)</span>
                 </div>
               </div>
+              <p class="scope-disclaimer" data-i18n="hero.scopeDisclaimer">Illustrative signal patterns and interface examples — not an exhaustive list of technical capabilities.</p>
             </div>
 
           </div>
         </div>
       </section>
+
+      <!-- QUICK SECTION NAVIGATION -->
+      <nav class="section-quick-nav" aria-label="Section navigation">
+        <div class="container section-quick-nav-inner">
+          <a href="#highlights" data-i18n="nav.highlights">Distinction</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#fab-lab" data-i18n="nav.fabLab">Fab Lab</a>
+          <a href="#malaz" data-i18n="nav.malaz">Malaz Academy</a>
+          <a href="#tronicshub" data-i18n="nav.tronicshub">TronicsHub</a>
+          <a href="#cv-workstation" data-i18n="nav.cv">Interactive CV</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+      </nav>
 
       <!-- DISTINCTION & HONORS SECTION -->
       <section class="section-wrapper" id="highlights">

@@ -49,8 +49,8 @@ class CvEngine {
         return {
           title: lang === 'ar' ? 'مطور أنظمة مدمجة وإنترنت الأشياء' : 'Embedded Systems & IoT Developer',
           summary: lang === 'ar' 
-            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف بمرتبة الشرف. متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. مشروع التخرج حاصل على 300/300.'
-            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, Excellent with Honors). Practical work includes in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. Graduation project awarded 300/300 Full Score.',
+            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف. متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. '
+            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, Excellent with Honors). Practical work includes in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. ',
           coreSkills: ['ESP32 / ESP32-S3 / FreeRTOS', 'Embedded C / C++', 'I²C, SPI, UART, I²S, NFC', 'Sensor Signal Conditioning', 'Robotics & Mobile Navigation', 'IoT & Telemetry Webhooks']
         };
 
@@ -123,12 +123,12 @@ class CvEngine {
           <h2 class="cv-sheet-name">${profile.name[lang]}</h2>
           <div class="cv-sheet-title">${roleInfo.title} | ${profile.nickname[lang]}</div>
           <div class="cv-sheet-contact">
-            <span>📍 ${profile.location[lang]}</span>
-            <span>📞 ${profile.phone}</span>
-            <span>✉️ ${profile.email}</span>
-            <span>🔗 linkedin.com/in/${profile.linkedinUser}</span>
-            <span>💻 github.com/${profile.githubUser}</span>
-            <span>📺 youtube.com/${profile.youtubeUser}</span>
+            <span>${profile.location[lang]}</span>
+            <span>${profile.phone}</span>
+            <span>${profile.email}</span>
+            <span>LinkedIn: linkedin.com/in/${profile.linkedinUser}</span>
+            <span>GitHub: github.com/${profile.githubUser}</span>
+            <span>YouTube: youtube.com/${profile.youtubeUser}</span>
           </div>
         </div>
 
@@ -143,13 +143,9 @@ class CvEngine {
         <!-- Technical Skills Matrix -->
         <div class="cv-sheet-section">
           <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'المهارات التقنية الأساسية' : 'CORE TECHNICAL SKILLS'}</h3>
-          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            ${roleInfo.coreSkills.map(sk => `
-              <span style="font-family: var(--font-mono); font-size: 0.78rem; padding: 4px 10px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; color: #166534; font-weight: 600;">
-                ${sk}
-              </span>
-            `).join('')}
-          </div>
+          <ul class="cv-sheet-bullets">
+            ${roleInfo.coreSkills.map(sk => `<li>${sk}</li>`).join('')}
+          </ul>
         </div>
 
         <!-- Experience -->
@@ -189,13 +185,11 @@ class CvEngine {
             <div class="cv-sheet-item">
               <div class="cv-sheet-item-head">
                 <span>${p.title[lang]}</span>
-                <span style="font-family: var(--font-mono); font-size: 0.78rem; color: #0284c7;">${p.badge}</span>
+                <span>${p.badge || ''}</span>
               </div>
               <div class="cv-sheet-item-sub">${p.tagline[lang]}</div>
               <p style="font-size: 0.88rem; color: #475569; margin-bottom: 6px;">${p.summary[lang]}</p>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: #64748b;">
-                <strong>Architecture:</strong> ${p.architecture}
-              </div>
+              <p><strong>System architecture:</strong> ${p.architecture}</p>
             </div>
           `).join('')}
         </div>
@@ -210,8 +204,8 @@ class CvEngine {
             </div>
             <div class="cv-sheet-item-sub">${edu.institution[lang]}</div>
             <ul class="cv-sheet-bullets">
-              <li><strong>${edu.grade[lang]}</strong> — ${edu.institution[lang]}</li>
-              <li><strong>Graduation Project:</strong> ${edu.gradProject.name} — <span style="color: #16a34a; font-weight: 700;">Score: 300 / 300 (Full Score)</span></li>
+              <li><strong>${edu.grade[lang]}</strong></li>
+              <li><strong>Graduation Project:</strong> ${edu.gradProject.name}</li>
             </ul>
           </div>
         </div>
@@ -241,10 +235,10 @@ class CvEngine {
         <!-- Languages -->
         <div class="cv-sheet-section">
           <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'اللغات' : 'LANGUAGES'}</h3>
-          <p style="font-size: 0.88rem; color: #334155;">
-            • <strong>Arabic:</strong> Native (اللغة الأم) &nbsp;&nbsp;|&nbsp;&nbsp; 
-            • <strong>English:</strong> Technical Working Proficiency (Strong Technical Documentation & Research)
-          </p>
+          <ul class="cv-sheet-bullets">
+            <li><strong>Arabic:</strong> Native</li>
+            <li><strong>English:</strong> Technical working proficiency</li>
+          </ul>
         </div>
       </div>
     `;

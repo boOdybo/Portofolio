@@ -52,7 +52,6 @@ const PORTFOLIO_DATA = {
   stats: [
     { value: "16", label: { en: "Project Records", ar: "سجلات مشروعات" }, icon: "cpu" },
     { value: "Honors", label: { en: "Academic Distinction", ar: "التميز الأكاديمي" }, icon: "award" },
-    { value: "300/300", label: { en: "Grad Project Score", ar: "الدرجة النهائية لمشروع التخرج" }, icon: "check-circle" },
     { value: "262", label: { en: "Lectures on Malaz", ar: "محاضرة على قناة ملاذ" }, icon: "video" },
     { value: "3", label: { en: "Major Awards (Hult / ISF)", ar: "جوائز ومسابقات كبرى" }, icon: "zap" }
   ],
@@ -71,15 +70,10 @@ const PORTFOLIO_DATA = {
       en: "Excellent with Honors",
       ar: "ممتاز مع مرتبة الشرف"
     },
-    ranking: {
-      en: "Electronics Division",
-      ar: "شعبة الإلكترونيات"
-    },
     gradProject: {
       name: "OptiNutri Scale",
-      score: "300 / 300 (100% Full Score — Excellent)",
-      en: "OptiNutri Scale — Connected Body Measurement & Personalized Nutrition Management Platform (Score: 300/300)",
-      ar: "ميزان OptiNutri الذكي — نظام متكامل لقياس المؤشرات الحيوية والتغذية الذكية (300/300)"
+      en: "OptiNutri Scale — Connected Body Measurement & Personalized Nutrition Management Platform",
+      ar: "ميزان OptiNutri الذكي — نظام متكامل لقياس المؤشرات الحيوية والتغذية الذكية"
     }
   },
 
@@ -128,8 +122,8 @@ const PORTFOLIO_DATA = {
       },
       category: "embedded-iot",
       tagline: {
-        en: "Graduation Project (Awarded 300/300 Full Score)",
-        ar: "مشروع التخرج الحاصل على الدرجة النهائية 300/300"
+        en: "Graduation Project",
+        ar: "مشروع التخرج"
       },
       summary: {
         en: "An intelligent body-composition body measurement and health intelligence station. Combines load cell instrumentation, ultrasonic precision height sensing, Bioelectrical Impedance Analysis (BIA) for body fat calculation, and real-time WiFi telemetry to a cloud platform for automated dynamic nutritional planning.",
@@ -147,10 +141,10 @@ const PORTFOLIO_DATA = {
       highlights: [
         { en: "Engineered sensor signal conditioning pipeline with 24-bit ADC calibration routines.", ar: "تصميم دوائر معايرة الإشارات الحيوية مع مصفوفة معالجة رقمية بدقة 24-bit." },
         { en: "Developed real-time wireless synchronization with dynamic nutrition generation algorithms.", ar: "بناء نظام مزامنة لاسلكي لحظي يولد برامج غذائية تفاعلية حسب الحالة الصحية والهدف." },
-        { en: "Achieved 300/300 final graduation score with highest committee commendation.", ar: "نال الدرجة النهائية الكاملة 300 من 300 مع إشادة خاصة من لجنة التحكيم." }
+        { en: "Graduation project recognized with committee commendation.", ar: "حظي المشروع بإشادة لجنة التحكيم." }
       ],
       featured: true,
-      badge: "Graduation Project: 300/300"
+      badge: "Graduation Project"
     },
     {
       id: "ai-robot",

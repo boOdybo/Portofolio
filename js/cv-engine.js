@@ -49,9 +49,9 @@ class CvEngine {
         return {
           title: lang === 'ar' ? 'مطور أنظمة مدمجة وإنترنت الأشياء' : 'Embedded Systems & IoT Developer',
           summary: lang === 'ar' 
-            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف (88%، الترتيب الثالث). متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. مشروع التخرج حاصل على 300/300.'
-            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, 88% Honors, Ranked 3rd). Proven expertise in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. Graduation project awarded 300/300 Full Score.',
-          coreSkills: ['ESP32 / ESP32-S3 / FreeRTOS', 'Embedded C / C++', 'I²C, SPI, UART, I²S, NFC', 'Sensor Signal Conditioning', 'Robotics & SLAM Navigation', 'IoT & Telemetry Webhooks']
+            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف بمرتبة الشرف. متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. مشروع التخرج حاصل على 300/300.'
+            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, Excellent with Honors). Practical work includes in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. Graduation project awarded 300/300 Full Score.',
+          coreSkills: ['ESP32 / ESP32-S3 / FreeRTOS', 'Embedded C / C++', 'I²C, SPI, UART, I²S, NFC', 'Sensor Signal Conditioning', 'Robotics & Mobile Navigation', 'IoT & Telemetry Webhooks']
         };
 
       case 'pcb':

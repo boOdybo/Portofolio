@@ -98,13 +98,13 @@ class PortfolioApp {
     const cards = [
       {
         variant: 'cyan',
-        rank: lang === 'ar' ? 'التقدير: ممتاز مع مرتبة الشرف' : 'Excellent with Honors',
+        rank: lang === 'ar' ? 'الترتيب: الثالث على الشعبة' : 'Ranked 3rd in Division',
         icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
-        title: lang === 'ar' ? 'ممتاز مع مرتبة الشرف' : 'Excellent with Honors',
+        title: lang === 'ar' ? 'ممتاز مع مرتبة الشرف (88%)' : 'Excellent with Honors (88%)',
         tag: lang === 'ar' ? 'مشروع التخرج: 300/300 الدرجة النهائية' : 'Grad Project Score: 300/300 Full Mark',
         desc: lang === 'ar' 
-          ? 'تخرج من كلية التكنولوجيا والتعليم بجامعة سوهاج بتقدير ممتاز مع مرتبة الشرف، وحصل مشروع التخرج على الدرجة النهائية 300 من 300.'
-          : 'Graduated from Sohag University with Excellent with Honors. The OptiNutri graduation project received a full score of 300/300.'
+          ? 'تخرج من كلية التكنولوجيا والتعليم بجامعة سوهاج بتقدير ممتاز مع مرتبة الشرف، الترتيب الثالث على شعبة الإلكترونيات والعاشر على الكلية، مع إنجاز مشروع التخرج بالدرجة النهائية 300 من 300 بإشادة لجنة التحكيم.'
+          : 'Graduated from Sohag University with highest honors, ranking 3rd in the Electronics Division and 10th College-Wide. Awarded 300/300 full score for the OptiNutri connected health platform.'
       },
       {
         variant: 'purple',
@@ -228,20 +228,6 @@ class PortfolioApp {
           <div class="box-label">⚡ ${window.i18n.t('modal.architectureFlow')}</div>
           <code>${project.architecture}</code>
         </div>
-
-        ${project.protocols && project.protocols.length ? `
-          <div class="project-protocols-block">
-            <h4>${lang === 'ar' ? 'واجهات وبروتوكولات مستخدمة' : 'Interfaces & Protocols'}</h4>
-            <div class="protocol-chip-row">${project.protocols.map(protocol => `<span>${protocol}</span>`).join('')}</div>
-          </div>
-        ` : ''}
-
-        ${project.contribution ? `
-          <div class="project-contribution-block">
-            <h4>${lang === 'ar' ? 'نطاق المساهمة والتوثيق' : 'Contribution & Evidence Scope'}</h4>
-            <p>${project.contribution[lang]}</p>
-          </div>
-        ` : ''}
 
         <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--color-primary); font-family: var(--font-mono);">
           🛠️ ${window.i18n.t('modal.technicalSpecs')}

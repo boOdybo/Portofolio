@@ -6,7 +6,7 @@
 class CvEngine {
   constructor(containerId) {
     this.container = document.getElementById(containerId);
-    this.currentRole = 'fablab'; // Default view tailored to the current Fab Lab application.
+    this.currentRole = 'embedded'; // 'embedded', 'pcb', 'trainer', 'master'
     if (!this.container) return;
 
     this.bindEvents();
@@ -49,9 +49,9 @@ class CvEngine {
         return {
           title: lang === 'ar' ? 'مطور أنظمة مدمجة وإنترنت الأشياء' : 'Embedded Systems & IoT Developer',
           summary: lang === 'ar' 
-            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف. متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. '
-            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, Excellent with Honors). Practical work includes in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. ',
-          coreSkills: ['ESP32 / ESP32-S3 / FreeRTOS', 'Embedded C / C++', 'I²C, SPI, UART, I²S, NFC', 'Sensor Signal Conditioning', 'Robotics & Mobile Navigation', 'IoT & Telemetry Webhooks']
+            ? 'مطور أنظمة مدمجة حاصل على بكالوريوس في التعليم الصناعي (تكنولوجيا الكهرباء - شعبة الإلكترونيات) بتقدير ممتاز مع مرتبة الشرف (88%، الترتيب الثالث). متخصص في برمجة المتحكمات الدقيقة (ESP32/ESP32-S3/Arduino) بلغة Embedded C/C++، وتكامل بروتوكولات الاتصال (I2C/SPI/UART/I2S)، ومعالجة إشارات المستشعرات الحيوية والصناعية، وبناء حلول إنترنت الأشياء المتصلة بالمنصات السحابية. مشروع التخرج حاصل على 300/300.'
+            : 'Electronics and Embedded Systems Developer with a Bachelor\'s degree in Industrial Education (Electronics Division, 88% Honors, Ranked 3rd). Proven expertise in developing hardware-software systems using ESP32, Arduino, and Embedded C/C++, integrating sensors, wireless telemetry, and real-time acquisition platforms. Graduation project awarded 300/300 Full Score.',
+          coreSkills: ['ESP32 / ESP32-S3 / FreeRTOS', 'Embedded C / C++', 'I²C, SPI, UART, I²S, NFC', 'Sensor Signal Conditioning', 'Robotics & SLAM Navigation', 'IoT & Telemetry Webhooks']
         };
 
       case 'pcb':
@@ -70,15 +70,6 @@ class CvEngine {
             ? 'مدرب تقني ومؤسس لأكاديمية ملاذ التعليمية (262 فيديو منشور في الرياضيات الجامعية والمعالجات ونظم التحكم) ومؤسس TronicsHub لتدريب الأردوينو والروبوتات واحتضان مشاريع التخرج. أمتلك قدرة مثبتة على تبسيط المفاهيم الهندسية المعقدة وربط النظريات بالتطبيق العملي.'
             : 'Technical Instructor and Educational Content Creator with 262 published university lectures on the Malaz YouTube channel covering Higher Mathematics, Control Systems, Intel 8085 Assembly, and Circuits. Founder of TronicsHub, delivering hands-on courses in Arduino, Robotics, and Graduation Project development.',
           coreSkills: ['Higher Mathematics (Calculus, ODE, Laplace, Fourier)', 'Intel 8085 Microprocessor & Assembly', 'Control Systems Theory & Stability', 'Arduino & Robotics Hands-on Workshops', 'Graduation Project Mentorship', 'Technical Curriculum Development']
-        };
-
-      case 'fablab':
-        return {
-          title: lang === 'ar' ? 'مدير معمل تصنيع رقمي / مشرف تقني' : 'Fab Lab Manager / Technical Lab Supervisor',
-          summary: lang === 'ar'
-            ? 'مطور أنظمة مدمجة وإلكترونيات ومؤسس TronicsHub، يجمع بين تطوير النماذج الأولية، برمجة المتحكمات، تكامل الحساسات والمحركات، تصميم الدوائر المطبوعة، والتدريب التقني. لديه خبرة في تدريس الإلكترونيات والأردوينو والروبوتات وإرشاد المشروعات التقنية. يمتلك خبرة محدودة بالطباعة ثلاثية الأبعاد، ويعمل على تطوير مهارات تشغيل الليزر وCNC وعمليات CAD/CAM. يركز على تنظيم دورة المشروع من المتطلبات والتصميم إلى التصنيع والتجميع والاختبار والتوثيق، مع الالتزام بالتدريب وإجراءات السلامة الخاصة بكل ماكينة.'
-            : 'Embedded-systems and electronics developer, founder of TronicsHub, combining prototype development, MCU firmware, sensor/actuator integration, PCB design, and technical instruction. Experienced in teaching electronics, Arduino, and robotics and supporting technical projects. Has limited practical exposure to 3D printing and is developing supervised machine-operation skills in laser cutting, CNC milling, and CAD/CAM workflows. Focuses on a structured path from requirements and design through fabrication planning, assembly, testing, and documentation, with machine-specific safety training as a prerequisite.',
-          coreSkills: ['Embedded C/C++ • ESP32 • Arduino • Raspberry Pi', 'Electronics, sensors, actuators & motor drivers', 'I²C • SPI • UART • I²S • Wi-Fi • Bluetooth', 'Altium Designer • PCB layout • Gerber / BOM', 'Prototype integration • troubleshooting • iteration', 'Technical instruction • workshop delivery • mentoring', 'FDM 3D printing: limited exposure • CNC / CO₂ laser: learning']
         };
 
       case 'master':
@@ -112,9 +103,7 @@ class CvEngine {
     } else if (this.currentRole === 'pcb') {
       relevantProjects = PORTFOLIO_DATA.projects.filter(p => p.id === 'optinutri' || p.id === 'smart-home' || p.id === 'desalination-monitor' || p.id === 'solar-dryer');
     } else if (this.currentRole === 'trainer') {
-      relevantProjects = PORTFOLIO_DATA.projects.filter(p => ['optinutri', 'ai-robot', 'sign-glove', 'esp32-robot-car', 'robotic-arm-pca9685'].includes(p.id));
-    } else if (this.currentRole === 'fablab') {
-      relevantProjects = PORTFOLIO_DATA.projects.filter(p => ['pet-filament-machine', 'robotic-arm-pca9685', 'esp32-robot-car', 'smart-medical-watch', 'optinutri', 'smart-deaf-wearable'].includes(p.id));
+      relevantProjects = PORTFOLIO_DATA.projects.filter(p => p.id === 'optinutri' || p.id === 'ai-robot' || p.id === 'sign-glove');
     }
 
     const html = `
@@ -123,12 +112,12 @@ class CvEngine {
           <h2 class="cv-sheet-name">${profile.name[lang]}</h2>
           <div class="cv-sheet-title">${roleInfo.title} | ${profile.nickname[lang]}</div>
           <div class="cv-sheet-contact">
-            <span>${profile.location[lang]}</span>
-            <span>${profile.phone}</span>
-            <span>${profile.email}</span>
-            <span>LinkedIn: linkedin.com/in/${profile.linkedinUser}</span>
-            <span>GitHub: github.com/${profile.githubUser}</span>
-            <span>YouTube: youtube.com/${profile.youtubeUser}</span>
+            <span>📍 ${profile.location[lang]}</span>
+            <span>📞 ${profile.phone}</span>
+            <span>✉️ ${profile.email}</span>
+            <span>🔗 linkedin.com/in/${profile.linkedinUser}</span>
+            <span>💻 github.com/${profile.githubUser}</span>
+            <span>📺 youtube.com/${profile.youtubeUser}</span>
           </div>
         </div>
 
@@ -143,9 +132,13 @@ class CvEngine {
         <!-- Technical Skills Matrix -->
         <div class="cv-sheet-section">
           <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'المهارات التقنية الأساسية' : 'CORE TECHNICAL SKILLS'}</h3>
-          <ul class="cv-sheet-bullets">
-            ${roleInfo.coreSkills.map(sk => `<li>${sk}</li>`).join('')}
-          </ul>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            ${roleInfo.coreSkills.map(sk => `
+              <span style="font-family: var(--font-mono); font-size: 0.78rem; padding: 4px 10px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 4px; color: #166534; font-weight: 600;">
+                ${sk}
+              </span>
+            `).join('')}
+          </div>
         </div>
 
         <!-- Experience -->
@@ -180,16 +173,18 @@ class CvEngine {
 
         <!-- Selected Engineering Projects -->
         <div class="cv-sheet-section">
-          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'مشروعات مختارة ذات صلة' : 'SELECTED RELEVANT PROJECTS'}</h3>
+          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'أبرز المشروعات الهندسية المنفذة' : 'SELECTED ENGINEERING PROJECTS'}</h3>
           ${relevantProjects.slice(0, 4).map(p => `
             <div class="cv-sheet-item">
               <div class="cv-sheet-item-head">
                 <span>${p.title[lang]}</span>
-                <span>${p.badge || ''}</span>
+                <span style="font-family: var(--font-mono); font-size: 0.78rem; color: #0284c7;">${p.badge}</span>
               </div>
               <div class="cv-sheet-item-sub">${p.tagline[lang]}</div>
               <p style="font-size: 0.88rem; color: #475569; margin-bottom: 6px;">${p.summary[lang]}</p>
-              <p><strong>System architecture:</strong> ${p.architecture}</p>
+              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: #64748b;">
+                <strong>Architecture:</strong> ${p.architecture}
+              </div>
             </div>
           `).join('')}
         </div>
@@ -204,19 +199,10 @@ class CvEngine {
             </div>
             <div class="cv-sheet-item-sub">${edu.institution[lang]}</div>
             <ul class="cv-sheet-bullets">
-              <li><strong>${edu.grade[lang]}</strong></li>
-              <li><strong>Graduation Project:</strong> ${edu.gradProject.name}</li>
+              <li><strong>${edu.grade[lang]}</strong> — ${edu.ranking[lang]}</li>
+              <li><strong>Graduation Project:</strong> ${edu.gradProject.name} — <span style="color: #16a34a; font-weight: 700;">Score: 300 / 300 (Full Score)</span></li>
             </ul>
           </div>
-        </div>
-
-        <div class="cv-sheet-section">
-          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'التصنيع الرقمي والاستعداد المعملي' : 'DIGITAL FABRICATION & LAB READINESS'}</h3>
-          <ul class="cv-sheet-bullets">
-            <li>${lang === 'ar' ? 'خبرة محدودة بالطباعة ثلاثية الأبعاد؛ يلزم توثيق نماذج عملية إضافية.' : 'Limited practical exposure to FDM 3D printing; additional documented sample builds are needed.'}</li>
-            <li>${lang === 'ar' ? 'تطوير المعرفة الأساسية بعمليات CO₂ Laser وCNC وCAD/CAM، مع ضرورة التدريب العملي والإشراف قبل تشغيل المعدات.' : 'Developing foundational knowledge of CO₂ laser, CNC, and CAD/CAM workflows; supervised hands-on training is required before operating equipment.'}</li>
-            <li>${lang === 'ar' ? 'الاهتمام بتوثيق إجراءات التشغيل والسلامة وإدارة الخامات وسير العمل داخل المعمل.' : 'Focus on documenting operating procedures, safety, materials, and repeatable lab workflows.'}</li>
-          </ul>
         </div>
 
         <!-- Honors & Awards -->
@@ -235,10 +221,10 @@ class CvEngine {
         <!-- Languages -->
         <div class="cv-sheet-section">
           <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'اللغات' : 'LANGUAGES'}</h3>
-          <ul class="cv-sheet-bullets">
-            <li><strong>Arabic:</strong> Native</li>
-            <li><strong>English:</strong> Technical working proficiency</li>
-          </ul>
+          <p style="font-size: 0.88rem; color: #334155;">
+            • <strong>Arabic:</strong> Native (اللغة الأم) &nbsp;&nbsp;|&nbsp;&nbsp; 
+            • <strong>English:</strong> Technical Working Proficiency (Strong Technical Documentation & Research)
+          </p>
         </div>
       </div>
     `;
@@ -257,28 +243,6 @@ class CvEngine {
 }
 
 // Global initialization
-// Support both normal page parsing and scripts loaded after DOMContentLoaded.
-function initializeCvEngine() {
-  const container = document.getElementById('cvPaperContainer');
-  if (!container || window.cvEngineInstance) return;
-
-  try {
-    if (typeof PORTFOLIO_DATA === 'undefined' || !PORTFOLIO_DATA.profile) {
-      throw new Error('Portfolio data is not available when the CV engine initializes.');
-    }
-    window.cvEngineInstance = new CvEngine('cvPaperContainer');
-  } catch (error) {
-    console.error('[CV Engine] Initialization failed:', error);
-    container.innerHTML = `
-      <div class="cv-sheet-preview" role="alert">
-        <h2 class="cv-sheet-name">تعذر تحميل السيرة الذاتية</h2>
-        <p>حدث خطأ أثناء إنشاء محتوى السيرة. أعد تحميل الصفحة، وإذا استمرت المشكلة يرجى إبلاغنا.</p>
-      </div>`;
-  }
-}
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initializeCvEngine, { once: true });
-} else {
-  initializeCvEngine();
-}
+window.addEventListener('DOMContentLoaded', () => {
+  window.cvEngineInstance = new CvEngine('cvPaperContainer');
+});

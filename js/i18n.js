@@ -20,6 +20,9 @@ const I18N_DICTIONARY = {
     hero: {
       status: "Available for Embedded & Hardware Engineering Roles",
       greeting: "Hello, I am",
+      fullName: "Abdelrahman Fathi Abodaif Ibrahim",
+      signalMode: "Signal / Interface",
+      scopeDisclaimer: "Illustrative signal patterns and interface examples — not an exhaustive list of technical capabilities.",
       bio: "Electronics & Embedded Systems Developer and Founder of TronicsHub. Dedicated to engineering robust hardware-software architectures, sensor acquisition, PCB design, robotics, and applied higher mathematics.",
       viewProjectsBtn: "Explore Projects",
       viewCvBtn: "Interactive Resume / CV",
@@ -40,8 +43,8 @@ const I18N_DICTIONARY = {
       skillsTitle: "Hardware, Firmware & Analytical Capabilities",
       skillsDesc: "Embedded firmware, electronics, communication interfaces, prototyping, and technical problem-solving, organized by practical domain.",
       protocolEyebrow: "Communication & Interfaces",
-      protocolTitle: "Protocols Used Across the Project Portfolio",
-      protocolDesc: "A project-linked view of the buses, interfaces, and network technologies represented in documented work.",
+      protocolTitle: "Selected Communication Interfaces & Technologies",
+      protocolDesc: "Selected examples represented in documented projects. This is a portfolio snapshot, not a complete inventory of technical knowledge or capabilities.",
       fabEyebrow: "Digital Fabrication & Lab Readiness",
       fabTitle: "From Digital Design to Physical Prototypes",
       fabDesc: "A transparent view of current exposure, working knowledge, and the practical machine-operation skills being developed.",
@@ -135,6 +138,9 @@ const I18N_DICTIONARY = {
     hero: {
       status: "الأنظمة المدمجة • النماذج الأولية • التدريب التقني",
       greeting: "مرحباً، أنا",
+      fullName: "عبدالرحمن فتحي أبوضيف إبراهيم",
+      signalMode: "الإشارة / الواجهة",
+      scopeDisclaimer: "أمثلة توضيحية لأشكال الإشارات وواجهات الاتصال، وليست حصرًا لقدراتك التقنية.",
       bio: "مطور أنظمة مدمجة ومدرب تقني ومؤسس TronicsHub، أركز على تحويل الأفكار إلى نماذج عملية عبر الإلكترونيات والبرمجيات المدمجة والروبوتات وتكامل الأنظمة والتدريب التطبيقي.",
       viewProjectsBtn: "استعراض المشاريع",
       viewCvBtn: "السيرة الذاتية التفاعلية",
@@ -155,8 +161,8 @@ const I18N_DICTIONARY = {
       skillsTitle: "العتاد، الفيرموير، والقدرات التحليلية",
       skillsDesc: "البرمجيات المدمجة والإلكترونيات وواجهات الاتصال والنماذج الأولية وحل المشكلات التقنية، مصنفة حسب المجال التطبيقي.",
       protocolEyebrow: "الاتصالات والواجهات",
-      protocolTitle: "البروتوكولات والواجهات المستخدمة في المشروعات",
-      protocolDesc: "عرض يربط نواقل الاتصال والواجهات وتقنيات الشبكات بالمشروعات التي وردت في سجل الأعمال.",
+      protocolTitle: "نماذج من واجهات الاتصال والتقنيات",
+      protocolDesc: "أمثلة مختارة من الواجهات والتقنيات الظاهرة في بعض المشروعات الموثقة؛ وليست قائمة حصرية بكل ما تتعامل معه تقنيًا.",
       fabEyebrow: "التصنيع الرقمي والاستعداد المعملي",
       fabTitle: "من التصميم الرقمي إلى النموذج المادي",
       fabDesc: "عرض واضح لمستوى الخبرة الحالية والمعرفة العملية والمهارات التي يجري تطويرها لتشغيل معدات التصنيع.",
@@ -195,7 +201,7 @@ const I18N_DICTIONARY = {
       networkNote: "اتصال الأجهزة وتبادل البيانات داخل الشبكات المحلية والتكامل مع التطبيقات والخوادم.",
       identificationTitle: "التعريف وتخزين البيانات",
       identificationNote: "التعريف اللا تلامسي وسير العمل مع وحدات التخزين القابلة للإزالة. FAT32 نظام ملفات وليس بروتوكول اتصال.",
-      integrityNote: "لا يعني إدراج هذه التقنيات تساوي مستوى الإتقان فيها. ينبغي ربط كل تقنية بمشروع ودليل تنفيذ ودور محدد."
+      integrityNote: "هذه أمثلة موثقة ضمن سجل المشروعات وليست حصرًا لمجالات المعرفة أو الأدوات التي يمكن التعامل معها."
     },
     training: {
       embeddedTitle: "الإلكترونيات والأنظمة المدمجة",

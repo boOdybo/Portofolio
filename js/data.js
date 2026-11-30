@@ -14,21 +14,21 @@ const PORTFOLIO_DATA = {
       ar: "ملاذ"
     },
     title: {
-      en: "Electronics & Embedded Systems Developer",
-      ar: "مطور أنظمة مدمجة وإلكترونيات"
+      en: "Embedded Systems, Prototyping & Technical Training",
+      ar: "الأنظمة المدمجة والنماذج الأولية والتدريب التقني"
     },
     subtitles: {
       en: [
-        "Founder & Lead Developer at TronicsHub",
-        "Hardware-Software Systems Architect",
-        "Technical Instructor & Content Creator (262+ Videos)",
-        "Top Academic Honors Graduate (88% — 300/300 Project)"
+        "Embedded Systems & Hardware Prototyping",
+        "IoT, Robotics & System Integration",
+        "Founder of TronicsHub & Technical Instructor",
+        "Digital Fabrication Learning Path & Lab Readiness"
       ],
       ar: [
-        "مؤسس ومطور الإلكترونيات في TronicsHub",
-        "مهندس معمارية أنظمة العتاد والبرمجيات المدمجة",
-        "مدرب تقني وصانع محتوى تعليمي (+262 فيديو)",
-        "خريج بمرتبة الشرف (88% — مشروع التخرج 300/300)"
+        "تطوير الأنظمة المدمجة والنماذج الإلكترونية الأولية",
+        "إنترنت الأشياء والروبوتات وتكامل الأنظمة",
+        "مؤسس TronicsHub ومدرب تقني",
+        "التصنيع الرقمي والاستعداد للمعامل التقنية"
       ]
     },
     location: {
@@ -44,14 +44,14 @@ const PORTFOLIO_DATA = {
     youtube: "https://youtube.com/@MaLaZ00",
     youtubeUser: "@MaLaZ00",
     summary: {
-      en: "Electronics & Embedded Systems Developer with a Bachelor's degree in Industrial Education (Electronics Division, 88% Honors, Ranked 3rd). Founder of TronicsHub, with extensive hands-on experience designing end-to-end embedded electronic systems, microcontrollers (ESP32/Arduino/8085), sensor telemetry, custom PCB design in Altium Designer, robotics, and assistive technologies. Creator of Malaz Academy with 262 published lectures in higher mathematics, control systems, and electronics.",
-      ar: "مطور إلكترونيات وأنظمة مدمجة حاصل على بكالوريوس التعليم الصناعي (شعبة الإلكترونيات، بتقدير ممتاز مع مرتبة الشرف 88%، والترتيب الثالث). مؤسس TronicsHub، أمتلك خبرة عملية واسعة في ابتكار وتصميم الأنظمة المدمجة المتكاملة، المتحكمات الدقيقة (ESP32 / Arduino / Intel 8085)، قياس ومعالجة الإشارات، تصميم الدوائر المطبوعة PCB عبر Altium Designer، الروبوتات والأنظمة المساعدة. مؤسس قناة ملاذ التعليمية بـ 262 فيديو في الرياضيات الجامعية ونظريات التحكم والإلكترونيات."
+      en: "Electronics and embedded-systems developer with a Bachelor's degree in Industrial Education — Electrical Technology (Electronics Division). Founder of TronicsHub, working across microcontrollers, sensor interfacing, firmware, PCB design, robotics, and prototype integration. Also a technical educator with a long-running Arabic educational channel and practical training activity.",
+      ar: "مطور إلكترونيات وأنظمة مدمجة حاصل على بكالوريوس التعليم الصناعي — تكنولوجيا الكهرباء (شعبة الإلكترونيات). مؤسس TronicsHub، أعمل على المتحكمات الدقيقة وواجهات الحساسات والبرمجيات المدمجة وتصميم الدوائر المطبوعة والروبوتات وتكامل النماذج الأولية. أعمل كذلك في التعليم والتدريب التقني وصناعة المحتوى التعليمي العربي."
     }
   },
 
   stats: [
-    { value: "10+", label: { en: "Hardware Systems Built", ar: "أنظمة عتادية منفذة" }, icon: "cpu" },
-    { value: "88%", label: { en: "Honors Degree (Top 3)", ar: "امتياز مع مرتبة الشرف (الـ 3)" }, icon: "award" },
+    { value: "16", label: { en: "Project Records", ar: "سجلات مشروعات" }, icon: "cpu" },
+    { value: "Honors", label: { en: "Academic Distinction", ar: "التميز الأكاديمي" }, icon: "award" },
     { value: "300/300", label: { en: "Grad Project Score", ar: "الدرجة النهائية لمشروع التخرج" }, icon: "check-circle" },
     { value: "262", label: { en: "Lectures on Malaz", ar: "محاضرة على قناة ملاذ" }, icon: "video" },
     { value: "3", label: { en: "Major Awards (Hult / ISF)", ar: "جوائز ومسابقات كبرى" }, icon: "zap" }
@@ -68,12 +68,12 @@ const PORTFOLIO_DATA = {
     },
     year: "2024",
     grade: {
-      en: "Excellent with Honors (88%)",
-      ar: "ممتاز مع مرتبة الشرف (88%)"
+      en: "Excellent with Honors",
+      ar: "ممتاز مع مرتبة الشرف"
     },
     ranking: {
-      en: "Ranked 3rd in Electronics Division | 10th College-wide",
-      ar: "الترتيب الثالث على شعبة الإلكترونيات | العاشر على الكلية"
+      en: "Electronics Division",
+      ar: "شعبة الإلكترونيات"
     },
     gradProject: {
       name: "OptiNutri Scale",
@@ -132,7 +132,7 @@ const PORTFOLIO_DATA = {
         ar: "مشروع التخرج الحاصل على الدرجة النهائية 300/300"
       },
       summary: {
-        en: "An intelligent medical-grade body measurement and health intelligence station. Combines load cell instrumentation, ultrasonic precision height sensing, Bioelectrical Impedance Analysis (BIA) for body fat calculation, and real-time WiFi telemetry to a cloud platform for automated dynamic nutritional planning.",
+        en: "An intelligent body-composition body measurement and health intelligence station. Combines load cell instrumentation, ultrasonic precision height sensing, Bioelectrical Impedance Analysis (BIA) for body fat calculation, and real-time WiFi telemetry to a cloud platform for automated dynamic nutritional planning.",
         ar: "محطة قياس وتحليل صحي ذكية متكاملة تجمع بين خلايا الوزن (Load Cells) مع مضخمات HX711، قياس الطول بالموجات فوق الصوتية، تحليل المقاومة الكهربائية الحيوية (BIA) لحساب نسبة الدهون، مع نقل بيانات فوري عبر WiFi إلى منصة سحابية لتوليد جداول تغذية علاجية مخصصة."
       },
       architecture: "Load Cells (HX711) + Ultrasonic + BIA Sensors ➔ ESP32 Core MCU ➔ WiFi Telemetry ➔ Cloud REST API ➔ Interactive Diet & Health Analytics Dashboard",
@@ -160,18 +160,18 @@ const PORTFOLIO_DATA = {
       },
       category: "robotics-ai",
       tagline: {
-        en: "SLAM Mapping, I2S Audio Pipeline & LLM Voice Interaction",
-        ar: "ملاحة ورسم خرائط SLAM وتفاعل صوتي كامل عبر I2S ونماذج الذكاء الاصطناعي"
+        en: "I2S Audio Pipeline & LLM Voice Interaction",
+        ar: "تفاعل صوتي عبر I2S ونماذج الذكاء الاصطناعي مع منصة روبوتية متنقلة"
       },
       summary: {
-        en: "An autonomous mobile robotics platform combining real-time SLAM environmental mapping, motor control telemetry, and an end-to-end embedded voice dialogue pipeline leveraging I2S MEMS microphones, Cloud LLM reasoning, Text-to-Speech synthesis, and MAX98357A DAC audio amplification.",
-        ar: "منصة روبوتية متنقلة ومستقلة تدمج خوارزميات الملاحة ورسم الخرائط SLAM، التحكم في المحركات، وسلسلة معالجة صوتية متكاملة عبر ميكروفون I2S MEMS الرقمي، وتكامل مع نماذج اللغة الكبيرة LLM للاستيعاب، ثم التوليد الصوتي TTS عبر مضخم الصوت الرقمي MAX98357A."
+        en: "An autonomous mobile robotics platform combining mobile-robot navigation and voice interaction, motor control telemetry, and an end-to-end embedded voice dialogue pipeline leveraging I2S MEMS microphones, Cloud LLM reasoning, Text-to-Speech synthesis, and MAX98357A DAC audio amplification.",
+        ar: "منصة روبوتية متنقلة تجمع بين التحكم في الحركة وسلسلة تفاعل صوتي عبر ميكروفون I2S MEMS، وخدمات تحويل الكلام إلى نص، ومعالجة الأوامر عبر نموذج لغوي، ثم إخراج الرد صوتيًا باستخدام MAX98357A."
       },
-      architecture: "I2S MEMS Mic ➔ Speech-to-Text ➔ LLM Brain ➔ Text-to-Speech ➔ MAX98357A I2S DAC ➔ Audio Speaker + SLAM Motor Navigation",
+      architecture: "I2S MEMS Mic ➔ Speech-to-Text ➔ LLM Brain ➔ Text-to-Speech ➔ MAX98357A I2S DAC ➔ Audio Speaker + Mobile Navigation Subsystem",
       specs: [
         { label: { en: "Audio Input", ar: "الإدخال الصوتي" }, value: "INMP441 I2S Digital MEMS Microphone" },
         { label: { en: "Audio Output", ar: "الإخراج الصوتي" }, value: "MAX98357A I2S Class D DAC + 3W Speaker" },
-        { label: { en: "Mapping & Nav", ar: "الملاحة والخرائط" }, value: "2D SLAM & Ultrasonic Proximity Arrays" },
+        { label: { en: "Mapping & Nav", ar: "الملاحة والخرائط" }, value: "Ultrasonic Proximity Sensing & Mobile Navigation" },
         { label: { en: "Controller", ar: "المتحكم الرئيسي" }, value: "ESP32-S3 High Performance Node" },
         { label: { en: "AI Engine", ar: "محرك الذكاء الاصطناعي" }, value: "Cloud LLM Pipeline + Edge Audio DSP" }
       ],
@@ -223,7 +223,7 @@ const PORTFOLIO_DATA = {
         ar: "تحديد مواقع اللهب والتوجه الذاتي وإخماد النيران"
       },
       summary: {
-        en: "An autonomous emergency response vehicle equipped with a calibrated flame detection sensor array, infrared obstacle navigation, and a high-pressure pump targeting system to detect and extinguish localized fires without human hazard.",
+        en: "An autonomous emergency response vehicle equipped with a calibrated flame detection sensor array, infrared obstacle navigation, and a pump-based extinguishing subsystem to detect and extinguish localized fires without human hazard.",
         ar: "مركبة استجابة طوارئ ذاتية القيادة مزودة بمصفوفة مستشعرات كشف اللهب المعايرة، وملاحة بالأشعة تحت الحمراء لتفادي العوائق، مع نظام مضخة مائية موجهة لإخماد مصادر النيران دون تعريض البشر للخطر."
       },
       architecture: "Multi-Directional Flame Array + IR Obstacle Avoidance ➔ Embedded Logic ➔ H-Bridge Motor Control + Relay-Driven Pump",
@@ -250,7 +250,7 @@ const PORTFOLIO_DATA = {
         ar: "معالجة بصمات الأصابع الضوئية وتخزين وتوثيق سجلات الحضور"
       },
       summary: {
-        en: "A standalone embedded attendance management unit featuring optical biometric fingerprint scanning, on-chip template matching, real-time clock timestamping, and internal non-volatile logging for secure academic verification.",
+        en: "A standalone embedded attendance management unit featuring optical biometric fingerprint scanning, on-chip template matching, real-time clock timestamping, and internal non-volatile logging for local attendance verification.",
         ar: "وحدة مدمجة مستقلة لإدارة الحضور والانصراف تعتمد على مسح البصمة الضوئية، المطابقة المباشرة على الشريحة، توثيق الوقت الحقيقي عبر RTC، وتخزين السجلات في ذاكرة غير متطايرة لمنع التلاعب."
       },
       architecture: "Optical Biometric Module (UART) + RTC Clock ➔ Embedded MCU ➔ OLED Display + EEPROM Log Bank",
@@ -260,7 +260,7 @@ const PORTFOLIO_DATA = {
         { label: { en: "Interface", ar: "واجهة المستخدم" }, value: "I2C Graphic Display + Status Audio Buzzer" }
       ],
       highlights: [
-        { en: "High-speed matching protocol over secure UART packet transactions.", ar: "بروتوكول اتصال سريع وآمن عبر حزم بيانات UART المشفرة." }
+        { en: "Fingerprint-module communication over UART for enrollment and verification.", ar: "بروتوكول اتصال سريع وآمن عبر حزم بيانات UART المشفرة." }
       ],
       featured: false,
       badge: "Biometrics"
@@ -299,12 +299,12 @@ const PORTFOLIO_DATA = {
       },
       category: "embedded-iot",
       tagline: {
-        en: "Multi-Parameter Industrial Water Quality & Flow Acquisition",
+        en: "Multi-Parameter Water Quality & Flow Acquisition",
         ar: "جمع بيانات جودة المياه والأملاح والتدفق وتوثيقها لحظياً"
       },
       summary: {
-        en: "An industrial-grade telemetry and process monitoring system engineered for water desalination testing rigs. Acquires real-time readings from TDS (Total Dissolved Solids), temperature, pressure, and water flow rate sensors with persistent SD data logging.",
-        ar: "نظام إلكتروني صناعي لمراقبة واختبار محطات تحلية المياه. يجمع البيانات اللحظية من مجسات الأملاح الكلية الذائبة (TDS)، الحرارة، الضغط، ومعدل تدفق المياه، مع حفظ السجلات اللحظية على بطاقة SD وتوفير مراقبة حية."
+        en: "A water-desalination monitoring system record describing acquisition of TDS, temperature, pressure, and flow readings with removable SD logging. Implementation status and calibration evidence should be documented.",
+        ar: "سجل مشروع لمراقبة منظومة تحلية المياه وجمع قراءات الأملاح والحرارة والضغط والتدفق مع التسجيل على بطاقة SD؛ يلزم توثيق حالة التنفيذ وأدلة المعايرة."
       },
       architecture: "Analog TDS Probe + Hall-Effect Flow Sensor + Temp Probe ➔ ADC Filter Matrix ➔ Embedded Logger + CSV Engine",
       specs: [
@@ -352,7 +352,7 @@ const PORTFOLIO_DATA = {
       },
       category: "renewable",
       tagline: {
-        en: "Solar Thermal + PV Electrical Heating with Environmental PID",
+        en: "Solar Thermal + PV Heating with Temperature / Humidity Control",
         ar: "تكامل الطاقة الحرارية والكهربائية الشمسية مع ضبط دقيق للحرارة"
       },
       summary: {
@@ -391,11 +391,142 @@ const PORTFOLIO_DATA = {
         { label: { en: "Motor Drivers", ar: "مشغلات المحركات" }, value: "High-Current PWM Differential H-Bridges" }
       ],
       highlights: [
-        { en: "Dual-priority safety override: proximity hardware interrupts immediately halt motors.", ar: "مقاطعة أمان عتادية ذات أولوية قصوى توقف المحركات عند وجود خطر فوراً." }
+        { en: "Proximity-based safety logic requests a motor stop when an obstacle enters the configured zone.", ar: "مقاطعة أمان عتادية ذات أولوية قصوى توقف المحركات عند وجود خطر فوراً." }
       ],
       featured: true,
       badge: "Assistive Tech"
     }
+    {
+      id: "esp32-robot-car",
+      title: { en: "ESP32 Bluetooth & Autonomous Robot Car", ar: "سيارة روبوتية ESP32 بالتحكم اليدوي والتلقائي" },
+      category: "robotics-ai",
+      tagline: { en: "Manual Bluetooth Control with Ultrasonic Obstacle Avoidance", ar: "تحكم يدوي عبر Bluetooth مع تجنب العوائق بالموجات فوق الصوتية" },
+      summary: { en: "A mobile robot with two operating modes: manual commands over Bluetooth and autonomous forward motion with obstacle detection, stop logic, and direction selection. The firmware includes a mode-switching command interface.", ar: "منصة روبوتية متحركة تعمل بوضعين: تحكم يدوي عبر Bluetooth، وحركة تلقائية للأمام مع اكتشاف العوائق والتوقف واختيار اتجاه الحركة. يتضمن البرنامج واجهة أوامر للتبديل بين نمطي التشغيل." },
+      architecture: "Bluetooth Command Interface / Ultrasonic Sensor ➔ ESP32 Mode Controller ➔ L298N Motor Driver ➔ DC Motors + Buzzer",
+      specs: [
+        { label: { en: "Controller", ar: "المتحكم" }, value: "ESP32" },
+        { label: { en: "Wireless Control", ar: "التحكم اللاسلكي" }, value: "Bluetooth Serial Commands" },
+        { label: { en: "Obstacle Detection", ar: "اكتشاف العوائق" }, value: "Ultrasonic Sensor" },
+        { label: { en: "Actuation", ar: "الحركة" }, value: "L298N + DC Motors" }
+      ],
+      protocols: ["Bluetooth Serial", "GPIO", "PWM", "Ultrasonic Echo Timing"],
+      highlights: [
+        { en: "Integrated manual and autonomous modes in one firmware flow.", ar: "دمج نمطي التحكم اليدوي والتلقائي داخل برنامج واحد." },
+        { en: "Implemented distance thresholding, stopping, and alert behavior.", ar: "تنفيذ منطق عتبة المسافة والتوقف والتنبيه عند اقتراب العائق." }
+      ],
+      contribution: { en: "Firmware integration and operating-mode logic were discussed; add build photographs and final hardware details to evidence the completed scope.", ar: "نوقش دمج البرنامج ومنطق أنماط التشغيل؛ أضف صور التجميع والتفاصيل النهائية للعتاد لإثبات نطاق التنفيذ." },
+      recordStatus: "implementation-details-to-confirm",
+      featured: true,
+      badge: "ESP32 Robotics"
+    },
+    {
+      id: "robotic-arm-pca9685",
+      title: { en: "Servo Robotic Arm — MG995 & PCA9685", ar: "ذراع روبوتية بمحركات MG995 ووحدة PCA9685" },
+      category: "robotics-ai",
+      tagline: { en: "Multi-Servo Position Control", ar: "التحكم في مواضع عدة محركات سيرفو" },
+      summary: { en: "A servo-actuated robotic-arm project using MG995 servos and a PCA9685 PWM controller. The documented scope covers coordinated servo positioning and the electronics required to drive multiple channels.", ar: "مشروع ذراع روبوتية يعتمد على محركات MG995 ووحدة PCA9685 للتحكم في إشارات PWM، مع تنسيق مواضع عدة محركات وتجهيز واجهة التحكم الإلكترونية." },
+      architecture: "Host MCU ➔ I²C ➔ PCA9685 PWM Driver ➔ MG995 Servo Actuators ➔ Arm Linkages",
+      specs: [
+        { label: { en: "Actuators", ar: "المشغلات" }, value: "MG995 Servo Motors" },
+        { label: { en: "PWM Controller", ar: "وحدة التحكم" }, value: "PCA9685" },
+        { label: { en: "Interface", ar: "واجهة الاتصال" }, value: "I²C" }
+      ],
+      protocols: ["I²C", "PWM"],
+      highlights: [{ en: "Uses a dedicated multi-channel PWM controller for servo actuation.", ar: "استخدام وحدة PWM متعددة القنوات للتحكم في محركات السيرفو." }],
+      contribution: { en: "The hardware combination is recorded; controller firmware, arm geometry, and demonstrated motion sequences need project evidence.", ar: "تم توثيق تجميعة العتاد؛ ويحتاج برنامج المتحكم وأبعاد الذراع وتسلسلات الحركة إلى أدلة تنفيذ." },
+      recordStatus: "implementation-details-to-confirm",
+      featured: true,
+      badge: "Robotics"
+    },
+    {
+      id: "smart-medical-watch",
+      title: { en: "ESP32-C3 Smart Health & Activity Watch", ar: "ساعة ذكية لمتابعة المؤشرات الحيوية والنشاط" },
+      category: "embedded-iot",
+      tagline: { en: "Wearable Sensor Integration & Round TFT Interface", ar: "دمج حساسات قابلة للارتداء وواجهة شاشة دائرية" },
+      summary: { en: "A wearable-device project based on ESP32-C3, combining optical pulse/oxygen sensing, temperature measurement, motion sensing, a round TFT display, rechargeable power, and vibration alerts. A companion Android application is part of the planned system.", ar: "مشروع جهاز قابل للارتداء يعتمد على ESP32-C3 ويجمع قياس النبض والأكسجة بصريًا ودرجة الحرارة والحركة، مع شاشة TFT دائرية وبطارية قابلة للشحن وتنبيهات اهتزازية. ويُعد تطبيق Android المصاحب جزءًا من المنظومة المستهدفة." },
+      architecture: "MAX30102 + MAX30205 + ADXL345 ➔ ESP32-C3 ➔ GC9A01 TFT / Vibration Alert ➔ Android App",
+      specs: [
+        { label: { en: "MCU", ar: "المتحكم" }, value: "ESP32-C3 Super Mini" },
+        { label: { en: "Optical Sensor", ar: "الحساس البصري" }, value: "MAX30102" },
+        { label: { en: "Temperature", ar: "الحرارة" }, value: "MAX30205" },
+        { label: { en: "Motion", ar: "الحركة" }, value: "ADXL345" },
+        { label: { en: "Display", ar: "الشاشة" }, value: "GC9A01 1.28-inch Round TFT" }
+      ],
+      protocols: ["I²C", "SPI", "GPIO", "PWM"],
+      highlights: [
+        { en: "Combines multiple sensing modalities in a constrained wearable form factor.", ar: "دمج أكثر من نوع قياس في مساحة جهاز صغير قابل للارتداء." },
+        { en: "Includes a round display, battery power path, and haptic-alert subsystem.", ar: "يتضمن شاشة دائرية ومسار تغذية بالبطارية ونظام تنبيه اهتزازي." }
+      ],
+      contribution: { en: "System architecture and component integration were discussed; add measurement-validation results and enclosure evidence before making clinical claims.", ar: "نوقشت معمارية النظام ودمج المكونات؛ أضف نتائج التحقق من القياسات وأدلة الغلاف قبل أي ادعاءات طبية." },
+      recordStatus: "implementation-details-to-confirm",
+      featured: true,
+      badge: "Wearable Systems"
+    },
+    {
+      id: "pet-filament-machine",
+      title: { en: "PET 3D-Printing Filament Maker", ar: "ماكينة تصنيع خيوط الطباعة ثلاثية الأبعاد من PET" },
+      category: "fabrication",
+      tagline: { en: "Temperature & Motor-Speed Control for Filament Production", ar: "التحكم في الحرارة وسرعة المحرك لإنتاج خيوط الطباعة" },
+      summary: { en: "A machine-development project intended to convert prepared PET bottle strips into 3D-printer filament. The control concept uses ESP32 for temperature regulation and motor-speed control, with a geared DC motor in the drive train.", ar: "مشروع تطوير ماكينة لتحويل شرائح زجاجات PET المجهزة إلى خيوط للطباعة ثلاثية الأبعاد. تعتمد معمارية التحكم على ESP32 لضبط درجة الحرارة وسرعة المحرك، مع محرك تيار مستمر ذي علبة تروس في منظومة السحب." },
+      architecture: "PET Strip Preparation ➔ Heated Forming Zone ➔ ESP32 Temperature & Speed Control ➔ Geared Motor Puller ➔ Filament Spool",
+      specs: [
+        { label: { en: "Controller", ar: "المتحكم" }, value: "ESP32" },
+        { label: { en: "Drive Motor", ar: "محرك السحب" }, value: "JGY-370-1285 Geared DC Motor (12V / 32RPM variant discussed)" },
+        { label: { en: "Control Variables", ar: "متغيرات التحكم" }, value: "Temperature and Motor Speed" },
+        { label: { en: "Output", ar: "الناتج" }, value: "PET-Based 3D-Printing Filament" }
+      ],
+      protocols: ["GPIO", "ADC / Sensor Input", "PWM"],
+      highlights: [
+        { en: "Connects embedded control with a physical manufacturing process and material handling.", ar: "يربط التحكم بالأنظمة المدمجة بعملية تصنيع مادية ومناولة الخامة." },
+        { en: "Can serve as a process-tuning case study for dimensional consistency and material testing.", ar: "يمكن أن يكون دراسة حالة لضبط العملية وثبات الأبعاد واختبار الخامة." }
+      ],
+      contribution: { en: "The control architecture and motor selection were discussed; mechanical design, thermal safety, and verified filament output need evidence.", ar: "نوقشت معمارية التحكم واختيار المحرك؛ ويحتاج التصميم الميكانيكي والأمان الحراري وإثبات إنتاج الخيط إلى توثيق." },
+      recordStatus: "implementation-details-to-confirm",
+      featured: true,
+      badge: "Digital Fabrication"
+    },
+    {
+      id: "raspberry-pi-face-attendance",
+      title: { en: "Raspberry Pi Camera-Based Face Attendance System", ar: "نظام تسجيل حضور بالكاميرا والتعرف على الوجوه باستخدام Raspberry Pi" },
+      category: "biometrics",
+      tagline: { en: "Edge Image Capture with Local-Network Processing", ar: "التقاط الصور طرفيًا ومعالجتها عبر الشبكة المحلية" },
+      summary: { en: "A camera-assisted attendance workflow using Raspberry Pi as the image-capture node. Frames are transferred over a local network to a computer for face processing and attendance registration.", ar: "منظومة حضور مدعومة بالكاميرا تستخدم Raspberry Pi كوحدة لالتقاط الصور، ثم تنقل الإطارات عبر الشبكة المحلية إلى حاسوب لمعالجة الوجوه وتسجيل الحضور." },
+      architecture: "Raspberry Pi + Camera ➔ LAN ➔ Host Computer / Face Processing ➔ Attendance Records",
+      specs: [
+        { label: { en: "Edge Device", ar: "الجهاز الطرفي" }, value: "Raspberry Pi (model to confirm)" },
+        { label: { en: "Image Source", ar: "مصدر الصور" }, value: "Camera Module" },
+        { label: { en: "Network", ar: "الشبكة" }, value: "Local Area Network" },
+        { label: { en: "Processing", ar: "المعالجة" }, value: "Host Computer (Face Processing)" }
+      ],
+      protocols: ["LAN", "TCP/IP"],
+      highlights: [
+        { en: "Separates image acquisition from compute-intensive face processing.", ar: "يفصل التقاط الصور عن معالجة الوجوه التي تحتاج قدرة حاسوبية أكبر." },
+        { en: "Designed for local-network operation rather than public-cloud dependence.", ar: "مصمم للعمل داخل الشبكة المحلية دون الاعتماد على سحابة عامة." }
+      ],
+      contribution: { en: "Requirements and architecture were discussed; camera streaming, face recognition, and attendance workflow require implementation evidence.", ar: "تمت مناقشة المتطلبات والمعمارية؛ ويحتاج بث الكاميرا والتعرف على الوجوه وسير تسجيل الحضور إلى أدلة تنفيذ." },
+      recordStatus: "implementation-details-to-confirm",
+      featured: true,
+      badge: "Raspberry Pi"
+    },
+    {
+      id: "smart-deaf-wearable",
+      title: { en: "Smart Deaf & Hard-of-Hearing Wearable", ar: "جهاز ذكي قابل للارتداء لمساعدة الصم وضعاف السمع" },
+      category: "biometrics",
+      tagline: { en: "Wearable Assistive Alert Concept", ar: "منظومة تنبيه مساعدة قابلة للارتداء" },
+      summary: { en: "An assistive wearable concept intended to help users perceive selected environmental alerts through non-audio feedback. The sensing method, alert vocabulary, and final hardware configuration remain unspecified until the implementation is documented.", ar: "فكرة جهاز مساعد قابل للارتداء تهدف إلى تنبيه المستخدم إلى بعض الإشارات أو الأحداث البيئية عبر وسائل تنبيه غير صوتية. تظل طريقة الاستشعار ونطاق التنبيهات والتجميعة النهائية غير محددة لحين توثيق التنفيذ." },
+      architecture: "Environmental Input (to be specified) ➔ Embedded Event Logic ➔ Haptic or Visual Alert",
+      specs: [
+        { label: { en: "Form Factor", ar: "شكل الجهاز" }, value: "Wearable Device" },
+        { label: { en: "Output", ar: "وسيلة التنبيه" }, value: "Non-audio Feedback (to be specified)" },
+        { label: { en: "Sensing", ar: "الاستشعار" }, value: "To be confirmed from implementation" }
+      ],
+      protocols: [],
+      highlights: [{ en: "Focuses on accessible non-audio interaction rather than a standalone sensor demonstration.", ar: "يركز على التفاعل الميسر والتنبيه غير الصوتي بدلًا من كونه تجربة حساس منفردة." }],
+      contribution: { en: "Concept-level record; define actual sensing, alert, and prototype status before presenting it as an implemented device.", ar: "سجل للمشروع على مستوى الفكرة؛ يجب تحديد الاستشعار ووسيلة التنبيه وحالة النموذج قبل عرضه كجهاز منفذ." },
+      recordStatus: "concept-details-to-confirm",
+      featured: false,
+      badge: "Assistive Technology"
+    },
   ],
 
   skills: {
@@ -455,7 +586,7 @@ const PORTFOLIO_DATA = {
         { name: "Open-Loop & Closed-Loop Control Analysis", level: "Advanced" },
         { name: "First-Order & Second-Order Transient Response", level: "Advanced" },
         { name: "Routh-Hurwitz Stability Criterion & Steady-State Error", level: "Advanced" },
-        { name: "Mobile Robotics, SLAM & Sensor Integration", level: "Advanced" },
+        { name: "Mobile Robotics & Sensor Integration", level: "Advanced" },
         { name: "MATLAB Basics & Engineering Computation", level: "Proficient" }
       ]
     },
@@ -469,6 +600,30 @@ const PORTFOLIO_DATA = {
         { name: "Fourier Series & Harmonic Analysis", level: "Expert / Instructor" },
         { name: "Engineering Statistics, Correlation & Linear Regression", level: "Expert / Instructor" },
         { name: "Classical Physics (Statics, Kinematics, Dynamics, Vectors)", level: "Expert / Instructor" }
+      ]
+    },
+    fabrication: {
+      categoryName: { en: "Digital Fabrication & Prototyping", ar: "التصنيع الرقمي والنماذج الأولية" },
+      icon: "layers",
+      items: [
+        { name: "FDM 3D Printing — limited practical exposure", level: "Basic Exposure" },
+        { name: "3D-Printed Enclosure & Part Design Concepts", level: "Working Knowledge" },
+        { name: "CO₂ Laser — vector preparation, materials and safety fundamentals", level: "Learning" },
+        { name: "CNC Milling — CAD/CAM and toolpath fundamentals", level: "Learning" },
+        { name: "Prototype Assembly, Fit Checks & Iterative Debugging", level: "Applied" },
+        { name: "PCB Outputs: Gerber, Drill Files & BOM", level: "Proficient" }
+      ]
+    },
+    training: {
+      categoryName: { en: "Technical Training & Lab Practice", ar: "التدريب التقني وممارسات المعمل" },
+      icon: "book-open",
+      items: [
+        { name: "Arduino & ESP32 Instruction", level: "Applied" },
+        { name: "Robotics & Embedded Project-Based Learning", level: "Applied" },
+        { name: "Technical Workshop Planning & Delivery", level: "Applied" },
+        { name: "Project Mentoring & Hardware/Firmware Debugging", level: "Applied" },
+        { name: "Technical Documentation & Demonstration", level: "Applied" },
+        { name: "Lab Safety, Equipment SOPs & Inventory Control", level: "Knowledge / To Validate" }
       ]
     }
   },
@@ -584,7 +739,32 @@ const PORTFOLIO_DATA = {
       { id: "embedded", title: { en: "Embedded Systems & IoT", ar: "الأنظمة المدمجة وإنترنت الأشياء" } },
       { id: "pcb", title: { en: "Electronics & PCB Design", ar: "الإلكترونيات وتصميم الـ PCB" } },
       { id: "trainer", title: { en: "Technical Trainer & Educator", ar: "التدريب التقني والتعليم" } },
+      { id: "fablab", title: { en: "Fab Lab Manager / Technical Supervisor", ar: "مدير معمل تصنيع رقمي / مشرف تقني" } },
       { id: "master", title: { en: "Comprehensive Master CV", ar: "السيرة المهنية الشاملة (Master CV)" } }
     ]
   }
 };
+
+
+/* Project-linked interface map. Keep conservative and update only with implementation evidence. */
+const PROJECT_PROTOCOLS = {
+  "optinutri": ["ADC", "GPIO", "Wi-Fi", "HTTP / REST API", "Webhooks"],
+  "ai-robot": ["I²S", "Wi-Fi", "GPIO", "PWM"],
+  "sign-glove": ["ADC", "I²C", "GPIO"],
+  "firefighting-robot": ["GPIO", "PWM"],
+  "fingerprint-attendance": ["UART", "I²C", "GPIO"],
+  "nfc-attendance": ["SPI", "NFC / RFID", "ISO/IEC 14443-A"],
+  "desalination-monitor": ["ADC", "SPI", "MicroSD", "FAT32"],
+  "smart-home": ["Wi-Fi", "GPIO", "PWM", "HTTP / REST"],
+  "solar-dryer": ["GPIO", "PWM", "1-Wire (DS18B20)"],
+  "voice-wheelchair": ["GPIO", "PWM", "UART"],
+  "esp32-robot-car": ["Bluetooth Serial", "GPIO", "PWM", "Ultrasonic Echo Timing"],
+  "robotic-arm-pca9685": ["I²C", "PWM"],
+  "smart-medical-watch": ["I²C", "SPI", "GPIO", "PWM"],
+  "pet-filament-machine": ["GPIO", "ADC / Sensor Input", "PWM"],
+  "raspberry-pi-face-attendance": ["LAN", "TCP/IP"],
+  "smart-deaf-wearable": []
+};
+PORTFOLIO_DATA.projects.forEach(project => {
+  if (!project.protocols) project.protocols = PROJECT_PROTOCOLS[project.id] || [];
+});

@@ -1281,3 +1281,43 @@
     padding: 24px;
   }
 }
+
+
+/* ==========================================================================
+   FAB LAB PORTFOLIO EXTENSIONS — preserve Electric Sapphire / Aurora system
+   ========================================================================== */
+.protocol-stack-panel,.fab-workflow-panel{margin-top:28px;padding:clamp(18px,3vw,28px);border:1px solid var(--border-subtle);border-radius:20px;background:var(--bg-card);box-shadow:var(--shadow-md)}
+.protocol-stack-heading{max-width:760px;margin-bottom:20px}
+.protocol-stack-heading h3,.fab-workflow-panel h3{font-size:1.25rem;margin:6px 0 8px;color:var(--text-main)}
+.protocol-stack-heading p,.protocol-integrity-note,.protocol-group-card p,.fab-capability-card p,.fab-workflow-panel p{color:var(--text-muted);line-height:1.75;font-size:.9rem}
+.protocol-groups-grid,.fab-capabilities-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.protocol-group-card,.fab-capability-card{min-width:0;padding:20px;border:1px solid var(--border-subtle);border-radius:16px;background:var(--bg-card)}
+.protocol-group-card h4,.fab-capability-card h3{margin:0 0 12px;color:var(--text-main);font-size:1rem}
+.protocol-chip-row,.fab-tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.protocol-chip-row span,.fab-tags span{display:inline-flex;align-items:center;padding:6px 10px;border:1px solid var(--border-subtle);border-radius:999px;background:var(--bg-app);color:var(--text-main);font:600 .75rem var(--font-mono)}
+.protocol-chip-row .protocol-linked{border-color:var(--color-primary);cursor:help}
+.protocol-integrity-note{margin:16px 0 0;font-size:.82rem}
+.fab-capability-card{position:relative;overflow:hidden}
+.fab-card-icon{width:48px;height:48px;display:grid;place-items:center;margin-bottom:16px;border-radius:14px;background:rgba(56,189,248,.12);color:var(--color-primary);font:800 1rem var(--font-mono)}
+.fab-status{display:inline-flex;margin-bottom:12px;padding:5px 9px;border-radius:999px;font-size:.7rem;font-weight:700}
+.status-exposure{background:rgba(52,211,153,.12);color:var(--color-accent)}
+.status-learning{background:rgba(245,158,11,.12);color:var(--color-signal-amber)}
+.fab-workflow-panel{display:grid;grid-template-columns:1fr 2fr;gap:18px;align-items:center}
+.fab-workflow-steps{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.fab-workflow-steps span{padding:8px 11px;border:1px solid var(--border-subtle);border-radius:10px;background:var(--bg-app);color:var(--text-main);font-size:.78rem}
+.fab-workflow-steps b{color:var(--color-primary)}
+.fab-workflow-panel p{grid-column:1/-1;margin:0}
+.project-protocols-block,.project-contribution-block{margin:20px 0;padding:16px;border:1px solid var(--border-subtle);border-radius:14px;background:var(--bg-app)}
+.project-protocols-block h4,.project-contribution-block h4{margin:0 0 8px;color:var(--color-primary);font-size:.95rem}
+.project-contribution-block p{margin:0;color:var(--text-secondary);line-height:1.75;font-size:.9rem}
+@media(max-width:900px){.protocol-groups-grid,.fab-capabilities-grid{grid-template-columns:1fr 1fr}.fab-workflow-panel{grid-template-columns:1fr}}
+@media(max-width:600px){.protocol-groups-grid,.fab-capabilities-grid{grid-template-columns:1fr}.fab-workflow-steps{align-items:stretch}.fab-workflow-steps b{display:none}.fab-workflow-steps span{flex:1 1 42%}}
+
+
+.training-capabilities-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.training-capability-card{position:relative;min-width:0;padding:22px;border:1px solid var(--border-subtle);border-radius:16px;background:var(--bg-card)}
+.training-index{display:inline-block;margin-bottom:14px;color:var(--color-primary);font:700 .78rem var(--font-mono);letter-spacing:.08em}
+.training-capability-card h3{margin:0 0 9px;color:var(--text-main);font-size:1.05rem}
+.training-capability-card p,.training-experience-note{margin:0;color:var(--text-muted);font-size:.9rem;line-height:1.75}
+.training-experience-note{margin-top:18px;padding:14px 18px;border-inline-start:3px solid var(--color-primary);background:var(--bg-card);border-radius:8px}
+@media(max-width:800px){.training-capabilities-grid{grid-template-columns:1fr}}

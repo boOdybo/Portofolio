@@ -1,0 +1,39 @@
+name: Validate portfolio
+
+on:
+  push:
+    branches:
+      - main
+      - feat/fab-lab-focused-portfolio
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          for file in js/*.js; do
+            echo "Checking $file"
+            node --check "$file"
+          done
+      - name: Verify project inventory
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const source = fs.readFileSync('js/data.js', 'utf8');
+          const match = source.match(/projects:\s*\[([\s\S]*?)\n\s*\],\s*\n\s*skills:/);
+          if (!match) throw new Error('Could not locate PORTFOLIO_DATA.projects');
+          const ids = [...match[1].matchAll(/id:\s*["']([^"']+)["']/g)].map(x => x[1]);
+          if (ids.length !== 16) throw new Error(`Expected 16 project records; found ${ids.length}`);
+          if (new Set(ids).size !== ids.length) throw new Error('Duplicate project IDs detected');
+          console.log(`Validated ${ids.length} unique project records.`);
+          NODE

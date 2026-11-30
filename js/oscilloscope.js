@@ -9,7 +9,7 @@ class HardwareOscilloscope {
     this.canvas = document.getElementById(canvasId);
     if (!this.canvas) return;
     this.ctx = this.canvas.getContext('2d');
-    this.mode = 'uart';
+    this.mode = 'square';
     this.phase = 0;
     this.isRunning = true;
     this.lastTime = performance.now();
@@ -56,6 +56,21 @@ class HardwareOscilloscope {
     if (!freqEl || !voltEl || !busEl) return;
 
     switch (this.mode) {
+      case 'square':
+        freqEl.textContent = '1.00 kHz';
+        voltEl.textContent = '0 – 3.3V';
+        busEl.textContent = 'Square Wave';
+        break;
+      case 'triangle':
+        freqEl.textContent = '500 Hz';
+        voltEl.textContent = '0 – 3.3V';
+        busEl.textContent = 'Triangle Wave';
+        break;
+      case 'sawtooth':
+        freqEl.textContent = '500 Hz';
+        voltEl.textContent = '0 – 3.3V';
+        busEl.textContent = 'Sawtooth Wave';
+        break;
       case 'uart':
         freqEl.textContent = '115.2 kbps';
         voltEl.textContent = '3.3V Logic';
@@ -215,6 +230,38 @@ class HardwareOscilloscope {
         break;
       }
 
+      case 'square': {
+        const period = 90;
+        const offset = (this.phase * 35) % period;
+        this.ctx.moveTo(0, highY);
+        for (let x = -offset; x < w + period; x += period) {
+          this.ctx.lineTo(Math.max(0, x), highY);
+          this.ctx.lineTo(Math.max(0, x), lowY);
+          this.ctx.lineTo(Math.min(w, x + period / 2), lowY);
+          this.ctx.lineTo(Math.min(w, x + period / 2), highY);
+        }
+        break;
+      }
+      case 'triangle': {
+        for (let x = 0; x <= w; x += 2) {
+          const p = ((x / 100) + this.phase * 0.35) % 1;
+          const v = p < 0.5 ? p * 4 - 1 : 3 - p * 4;
+          const y = midY - v * h * 0.25;
+          if (x === 0) this.ctx.moveTo(x, y); else this.ctx.lineTo(x, y);
+        }
+        break;
+      }
+      case 'sawtooth': {
+        const period = 100;
+        const offset = (this.phase * 25) % period;
+        this.ctx.moveTo(0, lowY);
+        for (let x = -offset; x < w + period; x += period) {
+          this.ctx.lineTo(Math.max(0, x), lowY);
+          this.ctx.lineTo(Math.min(w, x + period), highY);
+          this.ctx.lineTo(Math.min(w, x + period), lowY);
+        }
+        break;
+      }
       case 'sine': {
         for (let x = 0; x < w; x++) {
           const noise = (Math.random() - 0.5) * 2;

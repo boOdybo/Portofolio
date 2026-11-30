@@ -229,6 +229,20 @@ class PortfolioApp {
           <code>${project.architecture}</code>
         </div>
 
+        ${project.protocols && project.protocols.length ? `
+          <div class="project-protocols-block">
+            <h4>${lang === 'ar' ? 'واجهات وبروتوكولات مستخدمة' : 'Interfaces & Protocols'}</h4>
+            <div class="protocol-chip-row">${project.protocols.map(protocol => `<span>${protocol}</span>`).join('')}</div>
+          </div>
+        ` : ''}
+
+        ${project.contribution ? `
+          <div class="project-contribution-block">
+            <h4>${lang === 'ar' ? 'نطاق المساهمة والتوثيق' : 'Contribution & Evidence Scope'}</h4>
+            <p>${project.contribution[lang]}</p>
+          </div>
+        ` : ''}
+
         <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--color-primary); font-family: var(--font-mono);">
           🛠️ ${window.i18n.t('modal.technicalSpecs')}
         </h4>

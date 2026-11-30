@@ -98,13 +98,13 @@ class PortfolioApp {
     const cards = [
       {
         variant: 'cyan',
-        rank: lang === 'ar' ? 'الترتيب: الثالث على الشعبة' : 'Ranked 3rd in Division',
+        rank: lang === 'ar' ? 'التقدير: ممتاز مع مرتبة الشرف' : 'Excellent with Honors',
         icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
-        title: lang === 'ar' ? 'ممتاز مع مرتبة الشرف (88%)' : 'Excellent with Honors (88%)',
+        title: lang === 'ar' ? 'ممتاز مع مرتبة الشرف' : 'Excellent with Honors',
         tag: lang === 'ar' ? 'مشروع التخرج: 300/300 الدرجة النهائية' : 'Grad Project Score: 300/300 Full Mark',
         desc: lang === 'ar' 
-          ? 'تخرج من كلية التكنولوجيا والتعليم بجامعة سوهاج بتقدير ممتاز مع مرتبة الشرف، الترتيب الثالث على شعبة الإلكترونيات والعاشر على الكلية، مع إنجاز مشروع التخرج بالدرجة النهائية 300 من 300 بإشادة لجنة التحكيم.'
-          : 'Graduated from Sohag University with highest honors, ranking 3rd in the Electronics Division and 10th College-Wide. Awarded 300/300 full score for the OptiNutri connected health platform.'
+          ? 'تخرج من كلية التكنولوجيا والتعليم بجامعة سوهاج بتقدير ممتاز مع مرتبة الشرف، وحصل مشروع التخرج على الدرجة النهائية 300 من 300.'
+          : 'Graduated from Sohag University with Excellent with Honors. The OptiNutri graduation project received a full score of 300/300.'
       },
       {
         variant: 'purple',

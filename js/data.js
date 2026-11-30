@@ -161,11 +161,11 @@ const PORTFOLIO_DATA = {
       category: "robotics-ai",
       tagline: {
         en: "I2S Audio Pipeline & LLM Voice Interaction",
-        ar: "ملاحة ورسم خرائط SLAM وتفاعل صوتي كامل عبر I2S ونماذج الذكاء الاصطناعي"
+        ar: "تفاعل صوتي عبر I2S ونماذج الذكاء الاصطناعي مع منصة روبوتية متنقلة"
       },
       summary: {
         en: "An autonomous mobile robotics platform combining mobile-robot navigation and voice interaction, motor control telemetry, and an end-to-end embedded voice dialogue pipeline leveraging I2S MEMS microphones, Cloud LLM reasoning, Text-to-Speech synthesis, and MAX98357A DAC audio amplification.",
-        ar: "منصة روبوتية متنقلة ومستقلة تدمج خوارزميات الملاحة ورسم الخرائط SLAM، التحكم في المحركات، وسلسلة معالجة صوتية متكاملة عبر ميكروفون I2S MEMS الرقمي، وتكامل مع نماذج اللغة الكبيرة LLM للاستيعاب، ثم التوليد الصوتي TTS عبر مضخم الصوت الرقمي MAX98357A."
+        ar: "منصة روبوتية متنقلة تجمع بين التحكم في الحركة وسلسلة تفاعل صوتي عبر ميكروفون I2S MEMS، وخدمات تحويل الكلام إلى نص، ومعالجة الأوامر عبر نموذج لغوي، ثم إخراج الرد صوتيًا باستخدام MAX98357A."
       },
       architecture: "I2S MEMS Mic ➔ Speech-to-Text ➔ LLM Brain ➔ Text-to-Speech ➔ MAX98357A I2S DAC ➔ Audio Speaker + Mobile Navigation Subsystem",
       specs: [
@@ -299,12 +299,12 @@ const PORTFOLIO_DATA = {
       },
       category: "embedded-iot",
       tagline: {
-        en: "Multi-Parameter Industrial Water Quality & Flow Acquisition",
+        en: "Multi-Parameter Water Quality & Flow Acquisition",
         ar: "جمع بيانات جودة المياه والأملاح والتدفق وتوثيقها لحظياً"
       },
       summary: {
-        en: "An industrial-grade telemetry and process monitoring system engineered for water desalination testing rigs. Acquires real-time readings from TDS (Total Dissolved Solids), temperature, pressure, and water flow rate sensors with persistent SD data logging.",
-        ar: "نظام إلكتروني صناعي لمراقبة واختبار محطات تحلية المياه. يجمع البيانات اللحظية من مجسات الأملاح الكلية الذائبة (TDS)، الحرارة، الضغط، ومعدل تدفق المياه، مع حفظ السجلات اللحظية على بطاقة SD وتوفير مراقبة حية."
+        en: "A process-monitoring prototype for water-desalination testing. The documented architecture acquires readings from TDS, temperature, pressure, and water-flow sensors and stores records on removable SD media.",
+        ar: "نموذج أولي لمراقبة عملية تحلية المياه؛ تجمع معمارية النظام قراءات الأملاح الكلية الذائبة والحرارة والضغط ومعدل التدفق، مع حفظ السجلات على بطاقة SD."
       },
       architecture: "Analog TDS Probe + Hall-Effect Flow Sensor + Temp Probe ➔ ADC Filter Matrix ➔ Embedded Logger + CSV Engine",
       specs: [
@@ -352,7 +352,7 @@ const PORTFOLIO_DATA = {
       },
       category: "renewable",
       tagline: {
-        en: "Solar Thermal + PV Electrical Heating with Environmental PID",
+        en: "Solar Thermal + PV Heating with Temperature / Humidity Control",
         ar: "تكامل الطاقة الحرارية والكهربائية الشمسية مع ضبط دقيق للحرارة"
       },
       summary: {
@@ -744,3 +744,27 @@ const PORTFOLIO_DATA = {
     ]
   }
 };
+
+
+/* Project-linked interface map. Keep conservative and update only with implementation evidence. */
+const PROJECT_PROTOCOLS = {
+  "optinutri": ["ADC", "GPIO", "Wi-Fi", "HTTP / REST API", "Webhooks"],
+  "ai-robot": ["I²S", "Wi-Fi", "GPIO", "PWM"],
+  "sign-glove": ["ADC", "I²C", "GPIO"],
+  "firefighting-robot": ["GPIO", "PWM"],
+  "fingerprint-attendance": ["UART", "I²C", "GPIO"],
+  "nfc-attendance": ["SPI", "NFC / RFID", "ISO/IEC 14443-A"],
+  "desalination-monitor": ["ADC", "SPI", "MicroSD", "FAT32"],
+  "smart-home": ["Wi-Fi", "GPIO", "PWM", "HTTP / REST"],
+  "solar-dryer": ["GPIO", "PWM", "1-Wire (DS18B20)"],
+  "voice-wheelchair": ["GPIO", "PWM", "UART"],
+  "esp32-robot-car": ["Bluetooth Serial", "GPIO", "PWM", "Ultrasonic Echo Timing"],
+  "robotic-arm-pca9685": ["I²C", "PWM"],
+  "smart-medical-watch": ["I²C", "SPI", "GPIO", "PWM"],
+  "pet-filament-machine": ["GPIO", "ADC / Sensor Input", "PWM"],
+  "raspberry-pi-face-attendance": ["LAN", "TCP/IP"],
+  "smart-deaf-wearable": []
+};
+PORTFOLIO_DATA.projects.forEach(project => {
+  if (!project.protocols) project.protocols = PROJECT_PROTOCOLS[project.id] || [];
+});

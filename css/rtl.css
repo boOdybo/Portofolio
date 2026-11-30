@@ -61,3 +61,9 @@ html[dir="rtl"] .tweaks-panel {
   left: 24px;
   align-items: flex-start;
 }
+
+
+/* Fab Lab and protocol panels */
+html[dir="rtl"] .fab-workflow-steps{direction:rtl}
+html[dir="rtl"] .protocol-chip-row,html[dir="rtl"] .fab-tags{direction:rtl}
+html[dir="rtl"] .fab-workflow-panel{text-align:right}

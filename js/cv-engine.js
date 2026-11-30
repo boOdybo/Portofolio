@@ -6,7 +6,7 @@
 class CvEngine {
   constructor(containerId) {
     this.container = document.getElementById(containerId);
-    this.currentRole = 'embedded'; // 'embedded', 'pcb', 'trainer', 'master'
+    this.currentRole = 'fablab'; // Default view tailored to the current Fab Lab application.
     if (!this.container) return;
 
     this.bindEvents();
@@ -72,6 +72,15 @@ class CvEngine {
           coreSkills: ['Higher Mathematics (Calculus, ODE, Laplace, Fourier)', 'Intel 8085 Microprocessor & Assembly', 'Control Systems Theory & Stability', 'Arduino & Robotics Hands-on Workshops', 'Graduation Project Mentorship', 'Technical Curriculum Development']
         };
 
+      case 'fablab':
+        return {
+          title: lang === 'ar' ? 'مدير معمل تصنيع رقمي / مشرف تقني' : 'Fab Lab Manager / Technical Lab Supervisor',
+          summary: lang === 'ar'
+            ? 'مطور أنظمة مدمجة وإلكترونيات ومؤسس TronicsHub، يجمع بين تطوير النماذج الأولية، برمجة المتحكمات، تكامل الحساسات والمحركات، تصميم الدوائر المطبوعة، والتدريب التقني. لديه خبرة في تدريس الإلكترونيات والأردوينو والروبوتات وإرشاد المشروعات التقنية. يمتلك خبرة محدودة بالطباعة ثلاثية الأبعاد، ويعمل على تطوير مهارات تشغيل الليزر وCNC وعمليات CAD/CAM. يركز على تنظيم دورة المشروع من المتطلبات والتصميم إلى التصنيع والتجميع والاختبار والتوثيق، مع الالتزام بالتدريب وإجراءات السلامة الخاصة بكل ماكينة.'
+            : 'Embedded-systems and electronics developer, founder of TronicsHub, combining prototype development, MCU firmware, sensor/actuator integration, PCB design, and technical instruction. Experienced in teaching electronics, Arduino, and robotics and supporting technical projects. Has limited practical exposure to 3D printing and is developing supervised machine-operation skills in laser cutting, CNC milling, and CAD/CAM workflows. Focuses on a structured path from requirements and design through fabrication planning, assembly, testing, and documentation, with machine-specific safety training as a prerequisite.',
+          coreSkills: ['Embedded C/C++ • ESP32 • Arduino • Raspberry Pi', 'Electronics, sensors, actuators & motor drivers', 'I²C • SPI • UART • I²S • Wi-Fi • Bluetooth', 'Altium Designer • PCB layout • Gerber / BOM', 'Prototype integration • troubleshooting • iteration', 'Technical instruction • workshop delivery • mentoring', 'FDM 3D printing: limited exposure • CNC / CO₂ laser: learning']
+        };
+
       case 'master':
       default:
         return {
@@ -103,7 +112,9 @@ class CvEngine {
     } else if (this.currentRole === 'pcb') {
       relevantProjects = PORTFOLIO_DATA.projects.filter(p => p.id === 'optinutri' || p.id === 'smart-home' || p.id === 'desalination-monitor' || p.id === 'solar-dryer');
     } else if (this.currentRole === 'trainer') {
-      relevantProjects = PORTFOLIO_DATA.projects.filter(p => p.id === 'optinutri' || p.id === 'ai-robot' || p.id === 'sign-glove');
+      relevantProjects = PORTFOLIO_DATA.projects.filter(p => ['optinutri', 'ai-robot', 'sign-glove', 'esp32-robot-car', 'robotic-arm-pca9685'].includes(p.id));
+    } else if (this.currentRole === 'fablab') {
+      relevantProjects = PORTFOLIO_DATA.projects.filter(p => ['pet-filament-machine', 'robotic-arm-pca9685', 'esp32-robot-car', 'smart-medical-watch', 'optinutri', 'smart-deaf-wearable'].includes(p.id));
     }
 
     const html = `
@@ -173,7 +184,7 @@ class CvEngine {
 
         <!-- Selected Engineering Projects -->
         <div class="cv-sheet-section">
-          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'أبرز المشروعات الهندسية المنفذة' : 'SELECTED ENGINEERING PROJECTS'}</h3>
+          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'مشروعات مختارة ذات صلة' : 'SELECTED RELEVANT PROJECTS'}</h3>
           ${relevantProjects.slice(0, 4).map(p => `
             <div class="cv-sheet-item">
               <div class="cv-sheet-item-head">
@@ -199,10 +210,19 @@ class CvEngine {
             </div>
             <div class="cv-sheet-item-sub">${edu.institution[lang]}</div>
             <ul class="cv-sheet-bullets">
-              <li><strong>${edu.grade[lang]}</strong> — ${edu.ranking[lang]}</li>
+              <li><strong>${edu.grade[lang]}</strong> — ${edu.institution[lang]}</li>
               <li><strong>Graduation Project:</strong> ${edu.gradProject.name} — <span style="color: #16a34a; font-weight: 700;">Score: 300 / 300 (Full Score)</span></li>
             </ul>
           </div>
+        </div>
+
+        <div class="cv-sheet-section">
+          <h3 class="cv-sheet-section-title">${lang === 'ar' ? 'التصنيع الرقمي والاستعداد المعملي' : 'DIGITAL FABRICATION & LAB READINESS'}</h3>
+          <ul class="cv-sheet-bullets">
+            <li>${lang === 'ar' ? 'خبرة محدودة بالطباعة ثلاثية الأبعاد؛ يلزم توثيق نماذج عملية إضافية.' : 'Limited practical exposure to FDM 3D printing; additional documented sample builds are needed.'}</li>
+            <li>${lang === 'ar' ? 'تطوير المعرفة الأساسية بعمليات CO₂ Laser وCNC وCAD/CAM، مع ضرورة التدريب العملي والإشراف قبل تشغيل المعدات.' : 'Developing foundational knowledge of CO₂ laser, CNC, and CAD/CAM workflows; supervised hands-on training is required before operating equipment.'}</li>
+            <li>${lang === 'ar' ? 'الاهتمام بتوثيق إجراءات التشغيل والسلامة وإدارة الخامات وسير العمل داخل المعمل.' : 'Focus on documenting operating procedures, safety, materials, and repeatable lab workflows.'}</li>
+          </ul>
         </div>
 
         <!-- Honors & Awards -->

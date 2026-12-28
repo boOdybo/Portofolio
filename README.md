@@ -13,7 +13,7 @@ A static web portfolio that brings together technical project records, skill are
 This original portfolio edition uses a structured data file, application renderer and translation/CV modules. The ATS-focused edition is the recommended expanded view.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Structured project records"]:::data
     B["Arabic / English<br/>translations"]:::data
     C["Interface rendering"]:::logic
